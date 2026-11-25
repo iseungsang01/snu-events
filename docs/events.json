@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-24T06:00:03+09:00",
+  "fetched_at": "2026-11-26T06:00:03+09:00",
   "events": [
     {
       "id": "176327",
@@ -118,23 +118,6 @@
       "evidence": {
         "time_quote": "",
         "place_quote": "서울대학교 음악대학 49동 예술관 콘서트홀"
-      }
-    },
-    {
-      "id": "175817",
-      "title": "2026년 하반기 수요교양강좌 〈건축의 유산: 시대를 잇는 풍경〉",
-      "begin": "2026-09-30",
-      "end": "2026-11-18",
-      "summary": "서울대학교박물관에서는 관악구와 함께 매년 봄과 가을, ‘수요교양강좌’를 통해 학생과 교직원, 일반인에게 쉽고 흥미로우면서 수준 높은 강연을 제공하고 있습니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=175817",
-      "type": "특강·세미나",
-      "place": "서울대학교박물관 1층 강당",
-      "time": "14:00~16:00",
-      "source": "codex",
-      "search_text": "서울대학교박물관에서는 관악구와 함께 매년 봄과 가을, ‘수요교양강좌’를 통해 학생과 교직원, 일반인에게 쉽고 흥미로우면서 수준 높은 강연을 제공하고 있습니다. 2026년 상반기에는 현대의 건축과 도시를 중심으로 시간의 흐름 속에 쌓이고 겹쳐진 공간의 기억을 살펴보았습니다. 하반기에는 그 시선을 한국 건축의 역사로 돌려, 오늘날 우리가 마주하는 건축과 도시의 바탕에는 어떤 공간과 삶의 모습이 자리하고 있는지 되짚어 보고자 합니다. 이번 강좌에서는 움집과 기와집에서 한옥과 궁궐, 사찰에 이르기까지 시대에 따라 이어져 온 건축의 모습을 살펴보고, 근대에 들어 도시와 건축이 새롭게 변화하는 과정까지 함께 다룹니다. 여러 시대의 건축에 담긴 삶과 변화의 흔적을 따라가며 오늘날까지 이어지는 한국 건축의 역사와 의미를 새롭게 살펴보는 시간이 될 것입니다. - 일시 : 2026. 9. 30. ~ 11. 18. (총 8회) 매주 수요일 오후 2시~4시 - 장소 : 서울대학교박물관 1층 강당(대면 강의) -",
-      "evidence": {
-        "time_quote": "매주 수요일 오후 2시~4시",
-        "place_quote": "서울대학교박물관 1층 강당"
       }
     },
     {
@@ -325,23 +308,6 @@
       }
     },
     {
-      "id": "178520",
-      "title": "10,000보 드림 챌린지 보조 봉사 - 대학생활문화원 이웃사랑 11월 1차 특별단기봉사활동 및 나눔교육 참여자 모집",
-      "begin": "2026-11-02",
-      "end": "2026-11-17",
-      "summary": "11월 1차 특별단기봉사활동 및 나눔교육 참여자를 아래와 같이 모집하고 있사오니 많은 관심과 신청 바랍니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178520",
-      "type": "기타",
-      "place": "영등포공원",
-      "time": "09:00~14:30",
-      "source": "codex",
-      "search_text": "[ 대학생활문화원 이웃사랑 11월 1차 특별단기봉사활동 및 나눔교육 참여자 모집 ] 안녕하세요, 서울대학교 대학생활문화원 이웃사랑 발송 프로그램입니다. 11월 1차 특별단기봉사활동 및 나눔교육 참여자를 아래와 같이 모집하고 있사오니 많은 관심과 신청 바랍니다. < 11월 1차 특별단기봉사활동 및 나눔교육 > * 봉사명:「제2회 만보[10,000보] 드림 챌린지」지원 봉사활동 * 내용: 접수처·부스 운영, 이용자 보행 지원, 코스 안내, 행사 진행 보조 등 * 일 시: 2026년 11월 19일(목) 9:00~13:30(봉사 활동), 13:30~14:30(나눔 교육 및 식사 제공) * 장소: 영등포공원 (가까운 출구 : 영등포역 1번 출구 이용) * 신청: 2026년 11월 17일(화) 낮 12시까지(선착순 모집, 조기 마감될 수 있음) <신청 방법> SNU 비교과 등록 Url: https://extra.snu.ac.kr/ptfol/ pgm/view.do?dataSeq= PGM012002409 <특별단기봉사활동이란?> 지역사회 봉사지를 매달 선정하여 서울대학교 구성원들이 함께 봉사하는 프로그램입니다. 특별단기봉사활동에는 이웃사랑 직원/조교가 함께 참여하므로 봉사가 처음이거나 어색하신 분들도 편하게 참여하실 수 있습니다. 또한, 봉사 후 소감 나눔과 함께 식사도 제공해드립니다.",
-      "evidence": {
-        "time_quote": "9:00~13:30(봉사 활동), 13:30~14:30(나눔 교육 및 식사 제공)",
-        "place_quote": "영등포공원"
-      }
-    },
-    {
       "id": "178820",
       "title": "SNU Commons 융합 미디어 작품 공모전 참가 안내",
       "begin": "2026-11-02",
@@ -410,23 +376,6 @@
       }
     },
     {
-      "id": "178805",
-      "title": "[ 대학생활문화원 이웃사랑 11월 2차 특별단기봉사활동 및 나눔교육 참여자 모집 ]",
-      "begin": "2026-11-06",
-      "end": "2026-11-18",
-      "summary": "도전! 골든벨을 울려라 장애 인식 개선 캠페인 보조 자원봉사 - 대학생활문화원 이웃사랑 11월 2차 특별단기봉사활동 및 나눔교육 참여자 모집",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178805",
-      "type": "기타",
-      "place": "서울보라매초등학교 2층 강당",
-      "time": "09:00~13:00",
-      "source": "codex",
-      "search_text": "[ 대학생활문화원 이웃사랑 11월 2차 특별단기봉사활동 및 나눔교육 참여자 모집 ] 안녕하세요, 서울대학교 대학생활문화원 이웃사랑 프로그램입니다. 11월 2차 특별단기봉사활동 및 나눔교육 참여자를 아래와 같이 모집하고 있사오니 많은 관심과 신청 바랍니다. < 11월 2차 특별단기봉사활동 및 나눔교육 > * 봉사명:「도전! 골든벨을 울려라」장애 인식 개선 캠페인 보조 봉사활동 * 내용: 초등학교 3학년 학생 대상 장애 인식 개선 캠페인 운영 보조 봉사 * 일 시: 2026년 11월 20일(금) 9:00~12:00(봉사 활동), 12:00~13:00(나눔 교육 및 식사 제공) * 장소: 서울보라매초등학교 2층 강당 (가까운 출구 : 보라매공원역 2번 출구 이용) * 신청: 2026년 11월 18일(수) 오후 13시까지(선착순 모집, 조기 마감될 수 있음) <신청 방법> SNU 비교과 등록 Url: https://extra.snu.ac.kr/ptfol/ pgm/view.do?dataSeq= PGM012002410 <특별단기봉사활동이란?> 지역사회 봉사지를 매달 선정하여 서울대학교 구성원들이 함께 봉사하는 프로그램입니다. 특별단기봉사활동에는 이웃사랑 직원/조교가 함께 참여하므로 봉사가 처음이거나 어색하신 분들도 편하게 참여하실 수 있습니다. 또한, 봉사 후 소감 나눔과 함께 식사도 제공해드립니다.",
-      "evidence": {
-        "time_quote": "9:00~12:00(봉사 활동), 12:00~13:00(나눔 교육 및 식사 제공)",
-        "place_quote": "서울보라매초등학교 2층 강당"
-      }
-    },
-    {
       "id": "179591",
       "title": "[SNU Commons 중앙도서관]「AI Insight: 상상으로 잇는 관악의 미래」 전시 개최 안내",
       "begin": "2026-11-09",
@@ -475,23 +424,6 @@
       "evidence": {
         "time_quote": "",
         "place_quote": ""
-      }
-    },
-    {
-      "id": "178352",
-      "title": "Nature Masterclasses Expert Trainer-led(NMT) 라이브 워크숍 참가자 모집",
-      "begin": "2026-11-10",
-      "end": "2026-11-18",
-      "summary": "학부대학(BK21 대학원혁신사업)은 Nature Masterclasses Expert Trainer-led(NMT) 라이브 워크숍을 운영합니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178352",
-      "type": "특강·세미나",
-      "place": "온라인(GoToWebinar)",
-      "time": "",
-      "source": "codex",
-      "search_text": "학부대학(BK21 대학원혁신사업)은 Nature Masterclasses Expert Trainer-led(NMT) 라이브 워크숍을 운영합니다. Nature Portfolio 소속 전문 강사 3인이 생성형 AI 활용, 논문 투고·출판 전략, 학술 발표 역량을 실시간 온라인으로 강의합니다. 서울대학교 구성원 만 참여할 수 있는 프로그램이니 관심 있는 분들의 많은 참여 바랍니다. ■ 프로그램 개요 기간: 2026. 11. 10.(화) ~ 11. 18.(수) 구성: 워크숍 3개, 세션 9개 (세션당 2시간) 방식: 실시간 온라인 (GoToWebinar) 진행 언어: 영어 대상: 서울대학교 구성원 신청기한: 별도 마감일 없이 각 워크숍 시작 직전까지 신청하실 수 있습니다. ■ 세부 일정 (한국 시간 기준. 15:30 세션은 17:30, 18:00 세션은 20:00 종료) 워크숍 1. Harnessing Generative AI in Academic Publishing (학술 출판에서의 생성형 AI 활용) 11. 10.(화) 15:30–17:30 Responsible use of generative AI for researchers / Maybelline Yeo 10.(화) 18:00–20:00 Context engineering / Harry Shirley 11.(수) 15:30–17:30 Generative AI in academic writing / Maybelline Yeo 등록: https://attendee.gotowebinar. com/register/ 4624864123742828126 워크숍 2. Successful Submission and Publication Strategies (성공적인 투고 및 출판 전략) 11. 11.(수) 18:00–20:00 Successful submission strategies / Harry Shirley 12.(목) 15:30–17:30 Navigating editorial decisions & peer review / Maybelline Yeo 12.(목) 18:00–20:00 Maximizing discoverability / Harry Shirley 등록: https://attendee.gotowebinar. com/register/ 3612392035445159259 워크숍 3. Presentation Skills and Wrap-up (학술 발표 역량 및 마무리) 11. 17.(화) 15:30–17:30 Storytelling and preparing posters / Jeffrey Robens 17.(화) 18:00–20:00 Preparing slides / Harry Shirley 18.(수) 15:30–17:30 Professional presentation skills / Jeffrey Robens 등록: https://attendee.gotowebinar. com/register/ 3294249445472840286 ■ 신청 및 참여 방법 워크숍마다 따로 등록해야 합니다. 여러 워크숍에 참여하려면 각 워크숍 링크에서 모두 등록해 주세요. 등록 페이지의 워크숍 이름은 이 안내문과 다르게 보일 수 있습니다. 링크만 맞게 들어가셨다면 정상입니다. 워크숍 2 → “Getting Published: Effectively Communicating Your Research” 워크숍 3 → “Impressive Academic Presentations” 등록을 마치면 확인 메일이 발송됩니다. 받은편지함에 없으면 스팸함도 확인해 주세요. 당일에는 확인 메일의 참여 링크를 눌러 입장합니다. 세션 시작 전까지 등록을 마쳐야 입장할 수 있습니다. ■ 참여 준비 기기: 데스크톱 또는 노트북 접속을 권장합니다. 모바일 기기로도 참여할 수 있지만, 이 경우 GoToWebinar 앱을 미리 설치해 주세요. 음향: 원활한 청취를 위해 헤드셋 사용을 권장합니다. 워크북: 첫 워크숍 전에 워크북이 제공됩니다. 미리 내려받아 활동을 풀어 보면 워크숍에서 더 많이 얻을 수 있습니다. 접속 확인: GoToWebinar 시스템 요건은 아래 페이지에서 확인할 수 있습니다. www.gotomeeting.com/en-gb/ webinar/online-webinar-support ■ 다시보기 제공 대상: 워크숍 중 1회 이상 참석한 분 제공 방법: 각 워크숍의 마지막 회차가 끝나고 3일 이내에 Springer Nature에서 감사 메일을 보내드리며, 이 메일에 모든 회차의 녹화본 링크가 함께 들어 있습니다. 한 번도 참석하지 않으면 녹화본을 받으실 수 없으니, 1회 이상 꼭 참석해 주시기 바랍니다. ※ 메일이 오지 않으면 스팸메일함도 확인해 주세요. ■ 자주 묻는 질문 Q. 세 워크숍을 모두 들어야 하나요? A. 아닙니다. 원하는 워크숍만 골라 등록할 수 있습니다. Q. 영어 강의를 따라갈 수 있을지 걱정됩니다. A. 강의는 영어로 진행됩니다. 사전에 워크북을 살펴보시면 내용을 따라가는 데 도움이 됩니다. Q. 등록이나 접속이 안 됩니다. A. Nature 측 기술 지원 메일( )로",
-      "evidence": {
-        "time_quote": "",
-        "place_quote": "실시간 온라인 (GoToWebinar)"
       }
     },
     {
@@ -614,6 +546,23 @@
       }
     },
     {
+      "id": "179990",
+      "title": "2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내",
+      "begin": "2026-11-16",
+      "end": "2026-12-04",
+      "summary": "2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179990",
+      "type": "모집·안내",
+      "place": "",
+      "time": "09:30~17:00",
+      "source": "codex",
+      "search_text": "학부대학에서 2027학년도 기회균형선발특별전형 신입생을 위한 예비대학 SNU 새내기 러닝캠프의 멘토를 모집합니다. 이번 SNU새내기 러닝캠프에서 신입생들을 이끌어줄 재학생 선배 여러분의 많은 신청을 부탁드립니다. □ SNU 새내기 러닝캠프 일시 (수시, 정시 합격자 대상) 2027.2.15.(월) 09:30~17:00 □ 운영방식: 현장 대면 집합 교육 1. 멘토 모집 ○ 모집인원: 총 34명 내외(성비 고려 선발 예정) ○ 신청기간: 2026. 11. 16.(월) ~ 12. 4.(금) 자정까지 ○ 신청방법: 구글폼 온라인 신청 (QR코드 스캔) 또는 학부대학 홈페이지 공지사항 방문 ○ 합격자 발표: 2026. 12. 9.(수) (신청자 개별 통보) ○ 활동기간 [준비기간] 2026.12.14.(월)부터 [대면행사] 2027.2.15.(월) 2. 멘토 선발 기준 ○ 기회균형선발특별전형으로 입학한 재학생(필수) ○ 열정을 가지고 후배들을 이끌어줄 수 있는 리더십과 배려심 ○ SNU 새내기 러닝캠프 참여 경험 우대 (무경험자도 신청 가능) ○ 소속 대학, 학년, 남녀 비율 안배(2026 학번 이상부터 참여 가능 ex. 26, 25, 24, 23, 22, 21…학번 등) 3. 멘토 지원사항 ○ 수업 결석계 (필요시) ○ 멘토 활동 확인증 (필요시) ○ 멘토활동비 20만원(선배의 대학생활 노하우 발표자 +10만원) 4. 멘토 교육/활동 ○ 멘토 오리엔테이션 및 SNU 러닝캠프 준비회의 1회 의무 참여 (온라인 진행, 일정 12월 중 추후 공지) ○ (멘토링) 조별 멘토로 활동(1조당 멘티 10명 내외, 멘토 3명) ○ (멘토링) 단과대학 멘토와의 대화 진행 ○ (팀빌딩) 팀빌딩 준비 및 수행 ○ (희망자) 선배의 대학생활 노하우 기획 및 발표 ○ SNU 새내기 러닝캠프 신입생 참가 독려 및 대면행사 운영 지원 (대면 행사 필수 참여, 불참 시 2달 전 사전 통보 및 동 전형 출신 대체 멘토 반드시 구해야 함.) 5.",
+      "evidence": {
+        "time_quote": "09:30~17:00",
+        "place_quote": ""
+      }
+    },
+    {
       "id": "179426",
       "title": "제148회 규장각 컬로퀴엄: Kyrie Vermette",
       "begin": "2026-11-16",
@@ -628,108 +577,6 @@
       "evidence": {
         "time_quote": "오후 2시",
         "place_quote": "서울대학교 규장각한국학연구원(103동) 444호"
-      }
-    },
-    {
-      "id": "178460",
-      "title": "제147회 규장각 컬로퀴엄 | 147th Kyujanggak Colloquium",
-      "begin": "2026-11-17",
-      "end": "2026-11-17",
-      "summary": "2026년 11월 17일(화) 오후 2시, 규장각한국학연구원에서 제147회 컬로퀴엄을 개최합니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178460",
-      "type": "특강·세미나",
-      "place": "서울대학교 규장각한국학연구원(103동) 444호",
-      "time": "14:00",
-      "source": "codex",
-      "search_text": "안녕하세요, 2026년 11월 17일(화) 오후 2시 , 규장각한국학연구원에서 제147회 컬로퀴엄 을 개최합니다. 이번 행사에서는 규장각 방문학자 양성익(Arizona State University) 선생님께서 “Nationalism, Sovereignty, and Korean-style Democracy under Park Chung Hee” 라는 주제로 발표해 주실 예정입니다. 본 행사는 영어 로 진행되는 하이브리드 행사입니다. 많은 관심과 참여를 부탁드립니다. · 주 제: Nationalism, Sovereignty, and Korean-style Democracy under Park Chung Hee · 일 시: 2026년 11월 17일(화) 오후 2시 · 장 소: 서울대학교 규장각한국학연구원(103동) 444호 & Zoom 온라인 회의실(전날 이메일로 별도 안내 예정) · 언 어: 영어 · 발표자: 양성익(Arizona State University) · 사회자: John P. DiMoia(서울대학교) · 토론자: John P. DiMoia(서울대학교) · 사전 등록: https://docs.google.com/forms/ d/e/1FAIpQLSfjb56GZt8eP5y- N19LpeE3gusvwPDuwzl43ZVfu5zX5n ow0g/viewform?usp=dialog * 참여를 희망하시는 분께서는 11월 13일(금) 오후 5시 까지 신청해 주시기를 바랍니다. * 자세한",
-      "evidence": {
-        "time_quote": "오후 2시",
-        "place_quote": "서울대학교 규장각한국학연구원(103동) 444호"
-      }
-    },
-    {
-      "id": "178502",
-      "title": "11/17(화) 사회과학연구원 방법론 세미나 \"정치적 폭력 연구의 방법론적 과제\" (싱가포르 국립대학교 손상용 교수)",
-      "begin": "2026-11-17",
-      "end": "2026-11-17",
-      "summary": "사회과학연구원에서는 다양한 방법론에 대해 심층적으로 연구하고, 학제 간 교류를 위해 방법론 세미나를 개최하고 있습니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178502",
-      "type": "특강·세미나",
-      "place": "우석경제관(223동) 504호",
-      "time": "12:00~13:30",
-      "source": "codex",
-      "search_text": "사회과학연구원에서는 다양한 방법론에 대해 심층적으로 연구하고, 학제 간 교류를 위해 방법론 세미나를 개최하고 있습니다. 이번 2026년 2학기 사회과학연구원 2차 방법론 세미나는 아래와 같이 진행될 예정이니 많은 참여 부탁드립니다. < Methodological Challenges in the Study of Political Violence: Field Research, Causal Inference, Research Ethics, and New Technologies > Research on political violence, including war, repression, and genocide, poses unusual methodological challenges. Despite the importance of causal inference for scientific knowledge, exposure to violence is rarely randomly assigned, making causal identification difficult. Victims of violence are also often difficult to identify and reach, particularly when exposure leaves enduring physical or psychological trauma and raises heightened ethical concerns about research participation. These challenges become even more pronounced when studying historical violence that occurred in a particular time and place. In this seminar, Prof. Son examines how to address these methodological challenges through his research on the legacy of the atomic bombings. The first case studies atomic bomb survivors and their descendants in Japan and South Korea. It shows how to leverage historical and archival data to develop a design-based causal inference strategy, using his natural experiment on the atomic bombings as an example. It also demonstrates how to conduct field research with vulnerable human subjects by developing context-specific ethical approaches, building local field research teams, and working closely with survivor communities and organizations. The second case turns to the Hiroshima Peace Memorial Museum to examine how new technologies can be applied to the study of political violence. In particular, a fully navigable three-dimensional virtual museum is used to study how political messages about historical violence can reach and influence audiences across national borders. The seminar is intended as a practical guide for researchers studying political violence and other hard-to-reach populations. It highlights how to study political violence scientifically through rigorous causal inference, while addressing the practical challenges of field research, research ethics, and the use of new technologies. 발표자 : 손상용 교수 (싱가포르 국립대학교 리콴유 공공정책대학원) 일시: 11월 17일(화) 12:00-13:30 장소 : 우석경제관(223동) 504호",
-      "evidence": {
-        "time_quote": "12:00-13:30",
-        "place_quote": "우석경제관(223동) 504호"
-      }
-    },
-    {
-      "id": "178562",
-      "title": "서울공대 80주년 「이슈&보이스 포럼」",
-      "begin": "2026-11-17",
-      "end": "2026-11-17",
-      "summary": "서울대학교 공과대학·공학연구원은 서울공대 80주년을 맞이하여 오는 11월 17일 「이슈&보이스 포럼」을 아래와 같이 개최합니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178562",
-      "type": "특강·세미나",
-      "place": "",
-      "time": "",
-      "source": "codex",
-      "search_text": "안녕하십니까, 서울대학교 공과대학·공학연구원은 서울공대 80주년을 맞이하여 오는 11월 17일 「이슈&보이스 포럼」을 아래와 같이 개최합니다. 이번 포럼은 ‘도전의 80년 서울공대, 혁신의 미래를 말하다’라는 주제로, 서울공대가 걸어온 지난 80년의 성취를 돌아보고 미래 혁신을 위한 산업기술의 발전 방향에 대해 다양한 의견을 함께 나누는 자리로 마련하였습니다. 특히, 미·중 기술 패권 경쟁이 격화되는 가운데, 대한민국의 미래를 좌우할 핵심 생존 전략으로서의 ‘글로벌 선도기술’을 서울공대가 함께 고민합니다. 바쁘시더라도 참석하시어 뜻깊은 자리를 빛내 주시기 바라며, 원활한 행사 진행을 위해 참석여부는 11월 3일까지 아래 구글폼으로 등록하여 주시기 바랍니다. 사전 참석 등록: https://forms.gle/ inwFQfdw51cwRmb98 서울대학교 공과대학장·공학연구원장 김영오 드림 < 2026년 준비의 시간 > 1월~3월 서울공대 연구소들을 6개 연구그룹으로 기획 4월 서울공대 정책 연구과제 “글로벌 선도 대한민국 기술 영역 발굴” 발주 5월~9월 연구그룹별 3~5회, 총 20 여회 회의를 통해 선도기술 도출 10월 그룹별 자문 의견 반영 11월 17일 80주년 기념포럼의 일환으로 연구 결과 발표 12월 최종 연구보고서 출간",
-      "evidence": {
-        "time_quote": "",
-        "place_quote": ""
-      }
-    },
-    {
-      "id": "179213",
-      "title": "[정보화본부]ChatGPT Edu 고급활용법(AI 기업 초청 세미나(10차), 비대면 강의)",
-      "begin": "2026-11-17",
-      "end": "2026-11-17",
-      "summary": "정보화본부에서는 「2026 AI Native Campus Journey」 AI 기업 초청 세미나(10차)의 일환으로 OpenAI의 August Lee(Applied AI Architect)를 초청하여 ‘ChatGPT",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179213",
-      "type": "특강·세미나",
-      "place": "온라인(Zoom)",
-      "time": "13:30~15:00",
-      "source": "codex",
-      "search_text": "안녕하세요, 서울대학교 정보화본부입니다. 정보화본부에서는 「2026 AI Native Campus Journey」 AI 기업 초청 세미나(10차)의 일환으로 OpenAI의 August Lee(Applied AI Architect)를 초청하여 ‘ChatGPT Edu 고급 활용법’을 주제로 온라인 세미나를 개최합니다. 이번 세미나에서는 ChatGPT Sites·Plugins의 주요 기능과 활용 사례를 살펴보고, 이를 교육·연구·행정 업무에 적용하는 방법을 알아봅니다. ChatGPT Edu를 더욱 효과적으로 활용하고자 하는 서울대 구성원 여러분께 유익한 시간이 되기를 바랍니다. [세미나 안내] - 주제: ChatGPT Edu 고급 활용법(ChatGPT Sites·Plugins의 주요 기능과 활용 사례) - 연사: August Lee, OpenAI Applied AI Architect - 일시: 2026. 11. 17.(화) 13:30~15:00 - 진행방식: Zoom을 통한 온라인 진행(한국어) - 대상: 서울대학교 구성원 - 신청방법: 신청하러 가기(비교과시스템) - 참여안내: 선정자에게 Zoom 접속 링크를 별도 메일로 안내 -",
-      "evidence": {
-        "time_quote": "13:30~15:00",
-        "place_quote": "Zoom을 통한 온라인 진행(한국어)"
-      }
-    },
-    {
-      "id": "179237",
-      "title": "AI-BIO Workshop 2026 개최 안내 (11/17, 38동 517호)",
-      "begin": "2026-11-17",
-      "end": "2026-11-17",
-      "summary": "AI-BIO Workshop 2026은 Central Dogma 기반 파운데이션 모델과 멀티오믹스 인공지능(AI)을 활용한 가상세포(Virtual Cell) 구현 기술 및 연구 동향을 공유하고, 차세대 바이오 인공지",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179237",
-      "type": "특강·세미나",
-      "place": "서울대학교 글로벌공학교육센터(38동) 517호",
-      "time": "13:20~17:35",
-      "source": "codex",
-      "search_text": "Toward AI-Powered Virtual Cells AI-BIO Workshop 2026은 Central Dogma 기반 파운데이션 모델과 멀티오믹스 인공지능(AI)을 활용한 가상세포(Virtual Cell) 구현 기술 및 연구 동향을 공유하고, 차세대 바이오 인공지능의 발전 방향을 모색하기 위해 마련된 학술 워크숍입니다. 본 워크숍에서는 단일세포 전사체 분석을 통한 세포 계보(Cell Lineage) 재구성, RNA-단백질 상호작용 분석, 세포의 구조와 기능에 대한 다중 스케일 학습, 약물 반응 예측을 위한 표현학습 등 바이오 인공지능 분야의 주요 연구 주제를 다룹니다. 특히 Christopher H. Browne Distinguished Professor of Biology, Jian Ma(CMU) 교수와 Ray and Stephanie Lane Professor of Computational Biology Junhyong Kim(UPenn) 교수를 비롯한 국내외 석학 및 전문가를 초청하여 최신 연구 성과와 기술적 통찰을 공유하고, 가상세포 기술의 미래 가능성과 연구 협력 방향을 논의하고자 합니다. 바이오와 인공지능의 융합 연구에 관심 있는 연구자, 교수, 학생 및 산업계 관계자 여러분의 많은 관심과 참여를 바랍니다. [행사 안내] - 행사명: AI-BIO Workshop 2026 - 일시: 2026년 11월 17일(화) 13:20~17:35 - 장소: 서울대학교 글로벌공학교육센터(38동) 517호 - 주최: 주식회사 아이겐드럭 - 주관: 서울대학교 생물정보연구소 - 참가 대상: 바이오와 인공지능의 융합 연구에 관심있는 연구자 누구나 - 참여 링크 (17일 오전 마감/선착순 80명) : https://forms.gle/ ar7y2pjxATxQEXmb7",
-      "evidence": {
-        "time_quote": "13:20~17:35",
-        "place_quote": "서울대학교 글로벌공학교육센터(38동) 517호"
-      }
-    },
-    {
-      "id": "179408",
-      "title": "[한국정책지식센터]제1176회「정책&지식」포럼 개최 안내",
-      "begin": "2026-11-17",
-      "end": "2026-11-17",
-      "summary": "서울대학교 행정대학원 한국정책지식센터는 오는 2026년 11월 17일(화), 제1176회「정책&지식」포럼을 개최합니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179408",
-      "type": "특강·세미나",
-      "place": "서울대학교 행정대학원 57동 203호",
-      "time": "11:50~13:00",
-      "source": "codex",
-      "search_text": "서울대학교 행정대학원 한국정책지식센터는 오는 2026년 11월 17일(화), 제1176회「정책&지식」포럼 을 개최합니다. 이번 포럼은 \"가상자산과 스테이블코인이 바꿀 금융의 모습\" 주제로, 전문가를 모시고 의견을 청취하고 심도 있는 토론을 통해 정책과 지식의 확산에 기여하고자 합니다. 일시: 2026년 11월 17일(화) 시간: 오전 11시 50분 발제 시작 / 오후 1시경 종료 예정 장소: 서울대학교 행정대학원 57동 203호(하이브리드 진행) snu.webex.com/meet/gspaknow - 자료집 및 영상 안내 자료집: 포럼 당일 오전 11시경 한국정책지식센터 홈페이지( www.know.or.kr )에 업로드 예정 포럼 영상: 서울대학교 행정대학원 YouTube 채널에서 다시보기 제공 예정 많은 관심과 참여 부탁드립니다.",
-      "evidence": {
-        "time_quote": "오전 11시 50분 발제 시작 / 오후 1시경 종료 예정",
-        "place_quote": "서울대학교 행정대학원 57동 203호"
       }
     },
     {
@@ -764,91 +611,6 @@
       "evidence": {
         "time_quote": "",
         "place_quote": ""
-      }
-    },
-    {
-      "id": "178916",
-      "title": "[마음의 기초체력을 높이는 뇌회복의 기술]강좌 신청 안내",
-      "begin": "2026-11-18",
-      "end": "2026-11-18",
-      "summary": "마음의 기초체력을 높이는 뇌 회복의 기술을 주제로 정신건강 강좌를 보건진료소에서 개최합니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178916",
-      "type": "특강·세미나",
-      "place": "63동 3층 보건진료소 보건교육실",
-      "time": "13:30~14:30",
-      "source": "codex",
-      "search_text": "마음의 기초체력을 높이는 뇌 회복의 기술을 주제로 정신건강 강좌를 보건진료소에서 개최합니다. 학업과 과제, 진로 걱정으로 쉼이 서툰 학생들을 위한 1시간 마음 처방전, 서울대학교 보건진료소 정신건강의학과 교수님과 함께 진짜 회복을 시작해보세요. 일시: 2025년 11월 18일 수요일 13:30-14:30 장소: 63동 3층 보건진료소 보건교육실 초청 강사: 김은영 교수(서울대학교 보건진료소 정신건강의학과) 이런 분들께 꼭 추천합니다. 주말이나 침대에 누워 쉬고 있어도 과제 진로 생각에 맘이 무거운 분 작은 일에도 예민해지고, 만성 번아웃으로 에너지가 고갈된 분 자책감 없이 나를 온전히 횝고시키는 실질적인 스트레스 조절법이 필요한 분 * 교육 신청: https://wellbeing4u.snu. ac.kr/Module/Program/Program. asp?MODE=V&IDX=205 (정신건강센터 홈페이지) *",
-      "evidence": {
-        "time_quote": "13:30-14:30",
-        "place_quote": "63동 3층 보건진료소 보건교육실"
-      }
-    },
-    {
-      "id": "178955",
-      "title": "역사연구소 제136차 월례집담회 \"AI라는 호랑이 등에 올라타기: 소프트웨어를 매개로 한 역사연구의 심화·확대·산학화\"",
-      "begin": "2026-11-18",
-      "end": "2026-11-18",
-      "summary": "역사연구소 제136차 월례집담회 \"AI라는 호랑이 등에 올라타기: 소프트웨어를 매개로 한 역사연구의 심화·확대·산학화\"(11/18 수요일 12시)",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178955",
-      "type": "특강·세미나",
-      "place": "인문대학 신양관 국제회의실(4동 302호)",
-      "time": "12:00",
-      "source": "codex",
-      "search_text": "역사연구소 제136차 월례집담회 \"AI라는 호랑이 등에 올라타기: 소프트웨어를 매개로 한 역사연구의 심화·확대·산학화\"(11/18 수요일 12시) 안녕하세요, 선생님. 인문학연구원 역사연구소에서 제136차 월례집담회를 준비했습니다. 이번 집담회는 서울대학교 빅데이터혁신융합대학 이수화 선생님을 강연자로 모십니다. 학내 구성원 여러분의 많은 관심과 참여 부탁드립니다. 주제: AI라는 호랑이 등에 올라타기: 소프트웨어를 매개로 한 역사연구의 심화·확대·산학화 발표: 이수화 (서울대학교 빅데이터혁신융합대학) 사회: 허수 (서울대학교 역사학부 한국사학전공) 일시: 2026년 11월 18일 수요일 12시 장소: 인문대학 신양관 국제회의실(4동 302호) 참석을 미리 알려주신 분들께는 간단한 점심식사를 제공합니다. 참여를 희망하는 분께서는 역사연구소 메일( )로 참여의사를 밝혀주시기 바랍니다. 인문학연구원 역사연구소 드림 |",
-      "evidence": {
-        "time_quote": "2026년 11월 18일 수요일 12시",
-        "place_quote": "인문대학 신양관 국제회의실(4동 302호)"
-      }
-    },
-    {
-      "id": "179147",
-      "title": "[간호과학연구소]11/18(수) 겸무연구원 연구동향세미나 안내: 환자안전역량, 무엇을 측정하는가",
-      "begin": "2026-11-18",
-      "end": "2026-11-18",
-      "summary": "11월 겸무연구원 연구동향세미나를 안내드립니다. 환자안전역량은 무엇을 어떤 기준으로 측정하느냐에 따라 교육성과의 해석이 달라집니다. 이번 세미나에서는 WHO, CPSI, TeamSTEPPS 등 국제 프레임워크와 국내",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179147",
-      "type": "특강·세미나",
-      "place": "서울대학교 간호대학 본관 408호",
-      "time": "12:00~13:00",
-      "source": "codex",
-      "search_text": "안녕하세요. 서울대학교 간호과학연구소입니다. 11월 겸무연구원 연구동향세미나를 안내드립니다. 환자안전역량은 무엇을 어떤 기준으로 측정하느냐에 따라 교육성과의 해석이 달라집니다. 이번 세미나에서는 WHO, CPSI, TeamSTEPPS 등 국제 프레임워크와 국내외 측정도구를 비교하고, PSCSE 재구성과 타당화 연구 과정을 공유합니다. ■ 주제: 환자안전역량, 무엇을 측정하는가 ■ 연자: 이남주 교수 (서울대학교 간호대학) ■ 일시: 2026. 11. 18.(수) 12:00~13:00 ■ 장소: 서울대학교 간호대학 본관 408호 (Zoom 병행) - 하이브리드 진행 ■ 사전등록: 11월 16일(월) 오후 5시 마감 https://forms.gle/ zbPkswcEFaoZCuDDA 연자에게 묻고 싶은 질문이 있다면 등록 폼에 미리 남겨 주세요. 질의응답 시간에 교수님께 전달해 드립니다:) 대면 사전등록자에게는 간단한 점심을 드립니다! 자세한 내용은 첨부한 포스터를 참고해 주시기 바랍니다. 많은 관심과 참여 부탁드립니다. 서울대학교 간호과학연구소 사무국장 박정현 드림",
-      "evidence": {
-        "time_quote": "12:00~13:00",
-        "place_quote": "서울대학교 간호대학 본관 408호"
-      }
-    },
-    {
-      "id": "179219",
-      "title": "[학생사회공헌단 이음팀] 영화 〈이음〉 연건 캠퍼스 상영회 및 GV에 여러분을 초대합니다.",
-      "begin": "2026-11-18",
-      "end": "2026-11-18",
-      "summary": "학생사회공헌단 이음팀은 지난 2026년 1학기 동안 농인과 청인이 함께 살아가는 일상에 대해 고민하며, 단편영화 제작과 인식개선 프로젝트를 진행했습니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179219",
-      "type": "공연",
-      "place": "간호대학 제2연구동(13동) 2층 이윤경홀",
-      "time": "17:00~18:00",
-      "source": "codex",
-      "search_text": "- 일시: 11월 18일(수) 17:00–18:00 ·18:00–18:30: 단편영화 < 이음 > 상영 ※ 배리어프리 자막이 포함된 버전으로 상영됩니다. ·18:30–19:00: 감독·주연과의 대화(GV) - 장소: 간호대학 제2연구동(13동) 2층 이윤경홀 ※ 사전신청자에 한해 간식(팝콘과 음료)과 간단한 저녁식사가 제공됩니다. 참여를 원하시는 분은 아래 구글폼으로 신청 부탁드립니다. https://forms.gle/ b2BsRzpvTkHmpv539 안녕하세요, 서울대학교 글로벌사회공헌단 소속 학생사회공헌단 이음팀입니다. 학생사회공헌단 이음팀은 지난 2026년 1학기 동안 농인과 청인이 함께 살아가는 일상에 대해 고민하며, 단편영화 제작과 인식개선 프로젝트를 진행했습니다. 농인과의 교류활동, 장애학습보조도우미 인터뷰, 수어통역사님과의 수어 연습을 바탕으로 단편영화 <이음>을 완성했습니다. “나는 네가 나 대신 해주는 사람이 필요하지 않아.” 영화 <이음>은 사귄 지 100일이 조금 넘은 농인 대학생 지아와 청인 대학생 선우의 이야기입니다. 선우는 지아를 아끼기에 더 잘 돕고 싶어 하지만, 어느 순간 지아의 말과 선택을 대신하기 시작합니다. 지아는 ‘배려’라는 이름 아래 자신의 목소리가 점점 작아지는 것을 느낍니다. 사랑하는 마음에서 시작한 배려는 언제 상대를 위한 것이고, 언제 상대를 대신하는 일이 될까요? <이음>은 두 사람의 관계를 따라가며 ‘이해한다는 것’과 ‘함께한다는 것’의 의미를 조용하지만 선명하게 묻습니다. 영화를 본 뒤에는 감독과 주연 배우가 함께하는 GV도 진행됩니다. 제작 과정의 비하인드와 영화에 담긴 고민을 직접 듣고, 여러분의 생각도 함께 나누어 주세요.",
-      "evidence": {
-        "time_quote": "17:00–18:00",
-        "place_quote": "간호대학 제2연구동(13동) 2층 이윤경홀"
-      }
-    },
-    {
-      "id": "179567",
-      "title": "2026. 11. 18.(수) SNU AI.MED Talks 26 - 23rd Seminar( 가천의대 한창호 교수 )",
-      "begin": "2026-11-18",
-      "end": "2026-11-18",
-      "summary": "의료 인공지능 융합인재 양성 사업단 세미나 시리즈 ‘SNU AI.MED Talks 26’의 스물세번째 세미나에 여러분을 초대합니다.",
-      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179567",
-      "type": "특강·세미나",
-      "place": "온라인(Zoom)",
-      "time": "17:00~18:30",
-      "source": "codex",
-      "search_text": "의료 인공지능 융합인재 양성 사업단 세미나 시리즈 ‘SNU AI.MED Talks 26’의 스물세번째 세미나에 여러분을 초대합니다. 이번 세미나에서는 가천의대 한창호 교수의 「Harnessing Foundation Models for Trustworthy Opportunistic AI in Medicine」 을 주제로 강연합니다. - 일시 : 2026. 11. 18.(수) 17:00-18:30 - 온라인 ZOOM ID : (하단 포스터 QR 코드 접속 가능) - https://snu-ac-kr.zoom.us/j/ 87028298787 Routine health check-ups generate vast numbers of retinal photographs, chest radiographs, and electrocardiograms, in which deep learning can find disease signals beyond their original purpose. With foundation models, the bottleneck of such opportunistic AI has shifted from building models to choosing among dozens of publicly released ones and deciding which to trust. This talk presents a framework that evaluates candidates on accuracy, clinical utility beyond established clinical variables, and explainability quantified against anatomy and physiology, with case studies on dementia, osteoporosis, and electrocardiogram diagnosis. Across modalities, accuracy alone did not guarantee plausible reasoning or clinical value, and we discuss what still separates a well-chosen model from a trustworthy clinical tool. 많은 참여와 관심 부탁드립니다. 감사합니다.",
-      "evidence": {
-        "time_quote": "17:00-18:30",
-        "place_quote": "온라인 ZOOM"
       }
     },
     {
@@ -1855,6 +1617,23 @@
       }
     },
     {
+      "id": "179864",
+      "title": "SNUDataScienceSeminar 11.25(수)9시: China's AI Industry, Legend Capital 박준성 대표",
+      "begin": "2026-11-25",
+      "end": "2026-11-25",
+      "summary": "이번 주 데이터사이언스 세미나 연사는 중국의 대표적인 벤처캐피털 기업 Legend Capital의 공동 CIO인 박준성 대표입니다.",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179864",
+      "type": "특강·세미나",
+      "place": "온라인(Zoom)",
+      "time": "09:00~10:30",
+      "source": "codex",
+      "search_text": "이번 주 데이터사이언스 세미나 연사는 중국의 대표적인 벤처캐피털 기업 Legend Capital의 공동 CIO인 박준성 대표입니다. 박 대표는 이번 강연에서 중국 AI 산업의 현재와 미래를 조망하고, 중국이 글로벌 AI 기술 강국으로 부상하게 된 배경과 주요 성장 동인, 글로벌 AI 산업에 미치는 영향 및 Legend Capital의 AI 투자 전략에 대해 소개합니다. 박 대표는 연세대 경영학과를 졸업하고 일본 게이오대에서 MBA, 중국 칭화대에서 Executive MBA를 취득했습니다. 2005년 Legend Capital에 합류한 이후 중국 및 아시아 지역의 초기 단계 기술 투자를 주도해 왔으며, 현재는 한국, 일본, 중동 및 동남아시아를 아우르는 크로스보더 투자를 이끌고 있습니다. 주요 투자 포트폴리오로는 HYBE, ANYCOLOR, Lunit 등이 있으며, Eisenhower Fellow, Kauffman Fellow, Aspen Finance Leaders Fellow로도 활동하고 있습니다. Title: Present and Future of China's AI Industry: Race Towards Becoming a Technological Powerhouse Time: 2026. 11. 25. (Wed) 09:00 ~ 10:30 Zoom: https://snu-ac-kr.zoom.us/j/ 2507466555",
+      "evidence": {
+        "time_quote": "09:00 ~ 10:30",
+        "place_quote": "Zoom"
+      }
+    },
+    {
       "id": "178853",
       "title": "\"책임을 묻는 法, 학습하는 社會: 반복되는 재난과 책임 귀속의 재구성\" 콜로키움(11.26. 목, 19시, 온라인)",
       "begin": "2026-11-26",
@@ -1971,6 +1750,40 @@
       "evidence": {
         "time_quote": "오후 5시 - 6시 30분",
         "place_quote": "온라인 화상회의(ZOOM)"
+      }
+    },
+    {
+      "id": "179861",
+      "title": "연구총서 Book Talk 개최 안내(2026년 11월 26일)",
+      "begin": "2026-11-26",
+      "end": "2026-11-26",
+      "summary": "서울대학교 한국행정연구소에서는 2026년 11월 26일(목), 북 토크를 개최합니다.",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179861",
+      "type": "특강·세미나",
+      "place": "서울대학교 행정대학원 57동 204호",
+      "time": "11:30~12:50",
+      "source": "codex",
+      "search_text": "서울대학교 한국행정연구소에서는 2026년 11월 26일(목), 북 토크를 개최합니다. 강 연 엄석진 교수(서울대학교 행정대학원) 사 회 이수영 교수(서울대학교 행정대학원) 장 소 서울대학교 행정대학원 57동 204호 시 간 11시30분~12시50분 신 청 포스터 하단 QR < 책소개 > 한국행정학사 1880~1970: 내재적 모순과 극복 단절과 이식의 역사 속에서 발견한 우리 행정학의 뿌리, 100년의 사료로 깨우는 '한국행정학사' 이 책은 개화기부터 1970년대까지 한국 행정학의 형성과 전개 과정을 구체적인 사료와 증거를 바탕으로 재구성했다. 현대 한국 행정학의 기점으로 여겨지는 ‘미네소타 프로젝트’ 이전 시기, 즉 개화기와 대한제국기, 일제 강점기, 광복 직후 행정학 연구와 교육을 폭넓게 조명하며 그동안 상대적으로 소외되었던 지적 역사를 복원하고자 한다. 특히 미네소타 프로젝트를 통해 이식된 미국 행정학이 한국적 맥락에서 어떻게 변용되고 미세 조정되었는지를 분석하고, 행정학 연구뿐 아니라 교육과정의 역사적 변화와 국내외 연구자들의 활동까지 포괄하여 다룬다. 궁극적으로 이 책은 한국행정학사의 ‘단절과 연속’을 탐구함으로써 우리 행정학의 정체성과 학문적 유산을 깊이 있게 이해하고, 온고지신의 정신으로 미래의 한국 행정학을 설계하는 토대를 제공한다. 온라인과 오프라인 모두 참석 가능하오니, 관심있는 분들의 많은 참여 바랍니다.",
+      "evidence": {
+        "time_quote": "11시30분~12시50분",
+        "place_quote": "서울대학교 행정대학원 57동 204호"
+      }
+    },
+    {
+      "id": "179900",
+      "title": "SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26, Thu, 14:00–17:00)",
+      "begin": "2026-11-26",
+      "end": "2026-11-26",
+      "summary": "SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26, Thu, 14:00–17:00)",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179900",
+      "type": "기타",
+      "place": "국제처 1층 라운지(152동, CJ International Center)",
+      "time": "14:00~17:00",
+      "source": "codex",
+      "search_text": "2026학년도 2학기 OGA HAPPY HOUR 특별 행사 안내 이번 주 OGA HAPPY HOUR는 「2026 FALL FIESTA」 로 특별하게 진행됩니다! 11월 26일(목) 오후 2시부터 5시까지, 평소보다 운영 시간을 확대하여 총 3시간 동안 진행합니다. 그동안 수업이나 다른 일정으로 Happy Hour에 참여하기 어려웠던 학생들도 이번에는 조금 더 여유롭게 방문해 보세요! 푸드트럭의 맛있는 간식과 네컷사진 촬영 , 새로운 친구들과의 만남까지 즐길 수 있습니다. 외국인 유학생, 교환학생, 방문학생 및 한국인 학생 등 서울대학교 학생 누구나 참여할 수 있습니다. ☆ OGA HAPPY HOUR: 2026 FALL FIESTA □ 일시: 2026. 11. 26.(목) 14:00~17:00 □ 장소: 국제처 1층 라운지(152동, CJ International Center) □ 주요 프로그램: 푸드트럭, 네컷사진 촬영, 학생 교류 ※ 준비된 음식과 간식은 수량이 한정되어 있어 조기 소진될 수 있으니 양해 부탁드립니다.",
+      "evidence": {
+        "time_quote": "14:00~17:00",
+        "place_quote": "국제처 1층 라운지(152동, CJ International Center)"
       }
     },
     {
@@ -2093,6 +1906,74 @@
       }
     },
     {
+      "id": "179867",
+      "title": "2026 Data Science Colloquium:11.27.(금)11:00 김동수 교수",
+      "begin": "2026-11-27",
+      "end": "2026-11-27",
+      "summary": "서울대학교 데이터사이언스연구소에서 2026 Data Science Colloquium을 개최합니다.",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179867",
+      "type": "특강·세미나",
+      "place": "서울대학교 43-2동 B102호",
+      "time": "11:00",
+      "source": "codex",
+      "search_text": "안녕하세요. 서울대학교 데이터사이언스연구소에서 2026 Data Science Colloquium을 개최합니다. 11월 27일(금) 11시에 김동수(중앙대학교)와 함께 \" Understanding consumer demand with a microeconomic model \" 를 주제로 강연이 진행됩니다. 관심 있는 분들의 많은 참석을 부탁드립니다 일시: 2026년 11월 20일 금요일 오전 11시 장소: 서울대학교 43-2동 B102호 연사: 김동수 Associate Professor of Marketing School of Business Administration College of Business and Economics Chung-Ang University Title: Understanding consumer demand with a microeconomic model Abstract: Consumer demand arises from the trade-off between what is gained and what is given up in exchange. In both marketing and economics, it is commonly assumed that consumers make purchase decisions by maximizing their utility from consumption (what is gained), subject to constraints imposed by the resources required (what is given up). A direct utility function explicitly links demand quantities to utility, and the direct utility approach models consumer responses to marketing mix elements by maximizing this utility function within resource constraints. This seminar introduces the direct utility approach to modeling consumer demand and discusses its applications in marketing, with a focus on a paper that highlights the role of constraints in shaping demand. The featured paper develops a direct utility model of essential demand, representing non-discretionary consumption requirements as explicit minimum-consumption constraints, separate from consumer preferences. This separation identifies the welfare cost of the requirement itself and decomposes the welfare impact of a price shock into a pure price effect and an additional essentiality effect. Using volumetric conjoint data on baby puree purchases among parents of young infants, the paper shows that models with and without essentiality constraints fit observed choices similarly but yield substantially different counterfactual predictions. Essentiality constraints limit households’ ability to reduce consumption following price increases and amplify welfare losses, particularly among households with limited budgets. The model also quantifies the financial support needed to restore pre-shock welfare, offering a framework for comparing policy instruments in markets where consumers must purchase a minimum quantity. Bio: Dong Soo Kim is an Associate Professor of Marketing at Chung-Ang University Business School. Before joining Chung-Ang University, he served as an Assistant Professor of Marketing at the Fisher College of Business at The Ohio State University. He received his Ph.D. in Management Engineering from KAIST. His research focuses on quantitative marketing, particularly consumer choice and demand modeling, Bayesian estimation, and the integration of economic theory with machine learning. His work examines how consumer preferences, benefits, and resource constraints shape demand, with implications for pricing, product design, and consumer welfare. His research has appeared in Marketing Science, Management Science, and Quantitative Marketing and Economics.",
+      "evidence": {
+        "time_quote": "오전 11시",
+        "place_quote": "서울대학교 43-2동 B102호"
+      }
+    },
+    {
+      "id": "179891",
+      "title": "환경대학원 제268차 콜로키움 Who Holds the Keys? AI Power and Blind Spots in Property Mar",
+      "begin": "2026-11-27",
+      "end": "2026-11-27",
+      "summary": "환경대학원 제268차 콜로키움 Who Holds the Keys? AI Power and Blind Spots in Property Mar",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179891",
+      "type": "특강·세미나",
+      "place": "환경대학원 82동 113호",
+      "time": "",
+      "source": "codex",
+      "search_text": "ㅇ 주제 : Who Holds the Keys? AI, Power and Blind Spots in Property Markets ㅇ 일시: 2026년 11월 27일(금) 오후 15:00~17:00 ㅇ 장소: 환경대학원 82동 113호 ㅇ 주최/주관: 서울대학교 환경대학원 공간과 감각 연구실, 서울대학교 환경대학원 4단계 BK21: 대전환기 지속가능도시 혁신인재 양성단 ㅇ 사회 : 정현주 교수, 이효중 교수 / 서울대 환경대학원 도시 및 지역계획학 전공 ㅇ 강연자/소속: Thies Lindenthal 교수 (University of Cambridge) ㅇ",
+      "evidence": {
+        "time_quote": "",
+        "place_quote": "환경대학원 82동 113호"
+      }
+    },
+    {
+      "id": "179915",
+      "title": "예술의 전당 「드보르작의 신세계로부터」 를 중앙도서관에서 만나보세요",
+      "begin": "2026-11-27",
+      "end": "2026-11-27",
+      "summary": "예술의 전당 「드보르작의 신세계로부터」 를 중앙도서관에서 만나보세요",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179915",
+      "type": "공연",
+      "place": "SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스",
+      "time": "",
+      "source": "codex",
+      "search_text": "낯선 신대륙에서 마주한 벅찬 설렘의 이면에는 과연 어떤 마음이 숨어 있었을까요? \"신세계로부터\"는 체코의 거장 드보르작이 광활한 미국 땅에서 완성해 낸 걸작으로, 낯선 세계에 대한 경이로움과 고향을 향한 그리움을 웅장한 오케스트라로 펼쳐냅니다. 새로운 세계의 지평을 여는 이 위대한 선율의 여정을 직접 감상해보세요! * 예술의 전당 우수 작품 상영 - 병동소녀는 집으로, 돌아가지 않는다(연극): 11월 27일(금) 14:00~16:10 - 드보르작의 신세계로부터(클래식 음악): 11월 27일(금) 16:30~17:30 * 행사장소: SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스 * 참여대상: 서울대학교 구성원 및 일반 성인 * 관련",
+      "evidence": {
+        "time_quote": "",
+        "place_quote": "SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스"
+      }
+    },
+    {
+      "id": "179981",
+      "title": "제272회 콜로퀴움 안내",
+      "begin": "2026-11-27",
+      "end": "2026-11-27",
+      "summary": "제272회 콜로퀴움 안내",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179981",
+      "type": "특강·세미나",
+      "place": "서울대학교 아시아연구소 240호 (101동 240호)",
+      "time": "16:00~18:30",
+      "source": "codex",
+      "search_text": "주제1_ 오후 4:00~ 5:10 유전자로 알아보는 인류와 생물종의 역사 정충원 교수 (서울대학교 생명과학부) 주제2 _오후 5:20~ 6:30 전후시에 나타난 '나비' 이미지 김유중 교수 (서울대학교 국어국문학과) · 일시 : 11월 27일(금) 16:00 ~ 18:30 · 장소 : 서울대학교 아시아연구소 240호 (101동 240호) · 주최 : 서울대학교 국토문제연구소, 지리학과 BK21FOUR 4-PLUS 미래국토공간 혁신 교육연구단, 생태문화연구회 국토문제연구소의 콜로퀴움은 학생 및 교직원을 비롯한 서울대학교 구성원 뿐 아니라 관심이 있는 모든 분들이 자유롭게 참가하실 수 있습니다. 함께 고민하고 자유롭게 토론할 수 있는 자리가 되기를 바라며, 제269회 국토문제연구소 콜로퀴움에 여러분의 많은 참여와 성원을 부탁드립니다. 그 밖의",
+      "evidence": {
+        "time_quote": "16:00 ~ 18:30",
+        "place_quote": "서울대학교 아시아연구소 240호 (101동 240호)"
+      }
+    },
+    {
       "id": "179807",
       "title": "서울대에서 반달곰과 함께 살기 - 지리산 생태 활동가와 ‘공존’을 고민하다",
       "begin": "2026-11-28",
@@ -2144,6 +2025,23 @@
       }
     },
     {
+      "id": "179984",
+      "title": "서울대-홋카이도대 학술교류워크숍 \"SDGs 달성을 향한 한일 신진 인문학연구자의 책임과 전망\"",
+      "begin": "2026-11-30",
+      "end": "2026-11-30",
+      "summary": "서울대-홋카이도대 학술교류워크숍 \"SDGs 달성을 향한 한일 신진 인문학연구자의 책임과 전망\"",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179984",
+      "type": "특강·세미나",
+      "place": "서울대 국제대학원 140동 GL룸",
+      "time": "13:00~18:00",
+      "source": "codex",
+      "search_text": "서울대학교 일본연구소는 홋카이도 대학 미디어·커뮤니케이션 연구원과 공동으로 \"SDGs 달성을 향한 한일 신진 인문학연구자의 책임과 전망\" 이라는 주제의 분과세션을 개최합니다. 일시 : 2026년 11월 30일 (월요일) 13:00-18:00 장소 : 서울대 국제대학원 140동 GL룸 언어 : 일본어 (질의응답시 순차통역 제공) * 사전 신청 없이 누구나 참석 가능합니다. 본 분과 세션은 인문학과 사회과학의 관점에서 지속가능발전목표(SDGs)에 대해 다룹니다. 본 세션에서는 역사적, 문화적, 문학적, 교육적, 사회적 관점을 통해 지속가능성을 조명함으로써, 대학이 복잡한 사회적 과제를 이해하고 해결하는 데 어떻게 기여할 수 있는지 고찰하고자 합니다. 일본과 한국의 연구자들을 한자리에 모은 본 세션은 학제 간, 국경을 초월한 대화를 위한 플랫폼을 제공할 것입니다. 이러한 다양한 사례 연구와 학술적 교류를 통해 교육, 지적 다양성, 지역 협력에 대한 비판적 성찰을 포함하여 대학이 SDGs에 어떻게 기여할 수 있는지를 확인하고자 합니다.",
+      "evidence": {
+        "time_quote": "13:00-18:00",
+        "place_quote": "서울대 국제대학원 140동 GL룸"
+      }
+    },
+    {
       "id": "179564",
       "title": "철학사상연구소 제263회 정례 콜로키움 개최(탄밍란(譚明冉) 교수-난카이대학교)",
       "begin": "2026-12-01",
@@ -2158,6 +2056,40 @@
       "evidence": {
         "time_quote": "오후 3시-5시",
         "place_quote": "인문대학 6동 403호(철학사상연구소)"
+      }
+    },
+    {
+      "id": "179975",
+      "title": "사회과학연구원 고전강좌(12/2) “애덤스미스의 『도덕감정론』과 『국부론』에서의 인간과 사회 (김병연 교수)”",
+      "begin": "2026-12-02",
+      "end": "2026-12-02",
+      "summary": "사회과학연구원 고전강좌(12/2) “애덤스미스의 『도덕감정론』과 『국부론』에서의 인간과 사회 (김병연 교수)”",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179975",
+      "type": "특강·세미나",
+      "place": "우석경제관(223동) 504호",
+      "time": "12:00~13:30",
+      "source": "codex",
+      "search_text": "서울대학교 사회과학연구원은 유수 학자들의 시각을 통해 사회과학의 고전을 재조명하는 고전강좌를 진행하고 있습니다. 2026학년도 2학기 제2차 고전강좌 제목: 애덤 스미스의 『도덕감정론』과 『국부론』에서의 인간과 사회 발표자: 김병연 교수 (사회과학대 경제학부) 사회자: 정혁 교수 (국제대학원) 일시: 12월 2일 (수) 12:00 – 13:30 장소: 우석경제관(223동) 504호 사전 신청 링크: https://forms.gle/ DfrhELLHzfv8wJsJ8 [초록] 본 강의는 애덤 스미스의 주저인 『도덕감정론』과 『국부론』을 통해 그가 바라본 인간과 사회의 본질을 체계적으로 조명한다. 동감(sympathy)과 자리심(self-love)이 평범한 사람들의 도덕적 판단 및 경제적 행동 속에서 어떻게 상호작용하는지 그 긴밀한 관계를 추적한다. 나아가 그의 '보이지 않는 손'과 인식론을 연결하며, 인간 사회가 단순한 이익의 공동체를 넘어 '동감을 배우는 학교'로 기능함을 살펴본다. 또한 개인의 양심과 건전한 여론이 도덕적 질서의 기반이 되는 동시에, 경제적 경쟁과 공정한 법 집행이 어떻게 조화를 이루는지 검토한다. 이를 통해 두 저작에 담긴 인간 본성과 사회에 대한 통찰이 오늘날 우리 사회의 구조와 질서를 이해하는 데 어떤 시사점을 주는지 모색한다. ※ 강연 중 간단한 식사가 제공됩니다.",
+      "evidence": {
+        "time_quote": "12:00 – 13:30",
+        "place_quote": "우석경제관(223동) 504호"
+      }
+    },
+    {
+      "id": "179897",
+      "title": "베리타스 실천: 눈과 마음 2026 《나란히 다르게》",
+      "begin": "2026-12-02",
+      "end": "2026-12-03",
+      "summary": "베리타스 실천: 눈과 마음 2026 《나란히 다르게》",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179897",
+      "type": "전시",
+      "place": "서울대학교 68동 제1파워플랜트",
+      "time": "10:00~18:00",
+      "source": "codex",
+      "search_text": "안녕하세요. 서울대학교 〈베리타스 실천: 눈과 마음〉 수업과 연계한 결과보고전 《나란히 다르게》에 초대합니다. ■ 수업 소개 〈베리타스 실천: 눈과 마음〉은 '본다는 것이 무엇인가'라는 근원적 질문에서 출발하는 프로젝트 기반 교과목으로, 미술대학 서양화과 김정한 교수와 의과대학 조동현 교수의 팀티칭으로 운영되어 왔습니다. 눈의 신경생리학적 지식과 미적 심상의 창발을 함께 다루며, 현대미술·의학·인지과학을 가로지르는 새로운 바라보기의 방법론을 현장에서 실천해 왔습니다. 이 과정에서 수강생은 시각적 자극에 대해 타인과 소통하는 법을 익히고, 자신의 봄이 결코 표준이 아니었음을 확인합니다. 이 수업의 목적은 타인의 바라보기에 대한 공감과 성찰에 있습니다. ■ 전시 소개 《나란히 다르게》는 이 수업이 지난 수년간 대화와 관람의 기록으로 쌓아 온 것이 올해 처음으로 '창작'으로 나아간 결과를 교내외에 공유하는 전시입니다. 시각장애인 멘토와 학생들이 함께 만든 작업들을 통해, 서로의 차이를 지우지 않고도 함께 볼 수 있는 방법을 제안합니다. ■ 전시 개요 - 전시 기간: 2026년 12월 2일(수) – 12월 3일(목) - 관람 시간: 오전 10시 – 오후 6시 - 장소: 서울대학교 68동 제1파워플랜트 ■ 오프닝 및 강연 - 일시: 2026년 12월 2일(수) 오전 10시 - 가와우치 아리오: 『눈이 보이지 않는 친구와 예술을 보러 가다』 저자, 제14회 서울배리어프리영화제 상영작 〈눈이 보이지 않는 시라토리 씨, 예술을 보러 가다〉 감독 - 사토 마이코: 오사카 국립국제미술관 시각장애인과 비장애인이 함께 예술을 보는 일에 관심 있는 분들의 많은 관심과 방문 부탁드립니다. 주최·주관: 서울대학교 문화원, 클래스업(Class up) 후원: 서울대학교 학부대학 협력: 유니마인드랩 (시각장애인 멘토 섭외 및 연결)",
+      "evidence": {
+        "time_quote": "오전 10시 – 오후 6시",
+        "place_quote": "서울대학교 68동 제1파워플랜트"
       }
     },
     {
@@ -2192,6 +2124,40 @@
       "evidence": {
         "time_quote": "15:00~18:00",
         "place_quote": "서울대학교 연구공원 943동 1층 대형 세미나실"
+      }
+    },
+    {
+      "id": "179969",
+      "title": "Ilan Pappe on the Israel-Palestine Conflict & Palestine Studies",
+      "begin": "2026-12-03",
+      "end": "2026-12-03",
+      "summary": "Ilan Pappe on the Israel-Palestine Conflict & Palestine Studies",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179969",
+      "type": "특강·세미나",
+      "place": "SNUAC Youngone Hall (Building 101, Room 210)",
+      "time": "",
+      "source": "codex",
+      "search_text": "Palestine in a Connected World: Invited Lecture hosted by the American Studies Institute, the Department of History, & the SNUAC West Asia Center at Seoul National University Dec. 3 (Thu), 11am-1pm & 3-5pm @ SNUAC Youngone Hall (Building 101, Room 210) LECTURE ONE: The Origins of Violence in the Israel-Palestine Conflict (11am-1pm) LECTURE TWO: Do We Need Palestine Studies? (3-5pm) * 두 번째 강연에 대해서는 화면을 통한 영한 동시 통역이 제공됩니다. Ilan Pappe (University of Exeter) Ilan Pappe is an Israeli historian and socialist activist. He is a professor of history at the College of Social Sciences and International Studies at the University of Exeter in the United Kingdom, director of the university's European Centre for Palestine Studies, and co-director of the Exeter Centre for Ethno-Political Studies. A prominent figure among Israel’s ‘New Historians’ rewriting Israel's and Palestine's intertwined histories from a post-colonial and anti-Zionist perspective, Professor Pappe has written more than a dozen influential books including A Very Short History of the Israel-Palestine Conflict (Oneworld, 2024), Lobbying for Zionism on Both Sides of the Atlantic (Oneworld, 2024), The Biggest Prison on Earth: A History of the Occupied Territories (Oneworld, 2017), The Idea of Israel: A History of Power and Knowledge (Verso, 2014), The Forgotten Palestinians: A History of the Palestinians in Israel (Yale, 2011), The Ethnic Cleansing of Palestine (Oneworld, 2006), and A History of Modern Palestine: One World, Two Peoples (Cambridge, 2004). * registration: https://forms.gle/ fYdMnyZjYFDHkZW68 일란 파페의 서적 중 한국어 번역본: 《이스라엘 팔레스타인 분쟁의 아주 짧은 역사》 《팔레스타인 종족 청소: 이스라엘의 탄생과 팔레스타인의 눈물》 《팔레스타인 현대사: 하나의 땅, 두 민족》 《이스라엘에 대한 열 가지 신화: 유대인 역사학자의 통렬한 이스라엘 비판서》, 《불타는 세상 속 팔레스타인》(편저)",
+      "evidence": {
+        "time_quote": "",
+        "place_quote": "SNUAC Youngone Hall (Building 101, Room 210)"
+      }
+    },
+    {
+      "id": "179996",
+      "title": "『파친코』 저자 이민진 작가 초청 북토크 개최",
+      "begin": "2026-12-03",
+      "end": "2026-12-03",
+      "summary": "『파친코』 저자 이민진 작가 초청 북토크 개최",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179996",
+      "type": "특강·세미나",
+      "place": "서울대학교 중앙도서관 관정관 3층 양두석홀",
+      "time": "14:00~16:00",
+      "source": "codex",
+      "search_text": "< 이민진 작가 초청 북토크 > 에 여러분을 초대합니다. 이번 북토크에서는 세계적인 베스트셀러 『파친코』의 저자 이민진 작가님의 신작 『아메리칸 학원』(2026)을 바탕으로, ‘소설 『아메리칸 학원』이 포착한 교육의 욕망과 가족의 초상’을 주제로 한 작품 소개 및 대담을 진행합니다. 한국 근대화와 해외 이주, 그 속에서 피어난 이주민의 삶과 정체성, 그리고 뜨거운 교육열까지 소설 속에 담긴 한국인의 압축적 근대화와 가족의 이야기를 서울대학교 교수진과의 깊이 있는 대담을 통해 함께 탐색해 봅니다. 교육과 사회, 우리의 삶과 정체성에 대해 사유하고 싶은 모든 분의 많은 관심과 참여를 바랍니다. - 행사 일자 : 2026. 12. 3.(목) 14:00~16:00 - 행사 제목 : 이민진 작가 초청 북토크 - 행사 부제 : 소설 『아메리칸 학원』이 포착한 교육의 욕망과 가족의 초상 - 행사 도서 : 『아메리칸 학원』 (2026) - 작품 소개 : 이민진 작가 - 사 회 : 오헌석 교수(서울대학교 교육학과) - 대 담 : 장경섭 특임석좌 교수(서울대학교 사회학과) 서영채 명예교수(서울대학교 아시아언어문명학부) 유성상 교수(서울대학교 교육학과) - 행사장소 : 서울대학교 중앙도서관 관정관 3층 양두석홀 ※ 오시는 길: 관정관 GATE5 출입구 좌측의 외부 계단으로 올라오신 뒤, 우측의 양두석홀 출입문을 통해 행사장으로 들어오실 수 있습니다. - 행사대상 : 서울대학교 구성원 및 일반인 - 신청방법 : 사전 신청 또는 현장 참여 사전 신청하기 ※ 사전 우수 질문자 및 현장 질문자 20명 선정 강연도서(전 2권) 증정 - 주 최 : 서울대학교 중앙도서관, 서울대학교 교육연구소",
+      "evidence": {
+        "time_quote": "14:00~16:00",
+        "place_quote": "서울대학교 중앙도서관 관정관 3층 양두석홀"
       }
     },
     {
@@ -2328,6 +2294,23 @@
       "evidence": {
         "time_quote": "",
         "place_quote": "서울대학교 중앙도서관(62동)"
+      }
+    },
+    {
+      "id": "179894",
+      "title": "2026 동계 일본어캠프 참가자 모집",
+      "begin": "2027-01-26",
+      "end": "2027-02-03",
+      "summary": "2026 동계 일본어캠프 참가자 모집",
+      "url": "https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179894",
+      "type": "모집·안내",
+      "place": "서울대학교 인문대학 내 강의실(추후 재안내 예정)",
+      "time": "",
+      "source": "codex",
+      "search_text": "안녕하세요, 아시아언어문명학부 입니다. 2027년 1월 26일 화요일부터 2월 3일 수요일까지 2026학년도 동계 일본어캠프가 진행 될 예정입니다. 일본어 캠프는 원어민 선생님들과의 단기 집중 수업을 통해 현지 어학연수에 준하는 학습 효과를 얻을 수 있는 집중 일본어 학습 프로그램입니다. 일본어 학습에 관심 있는 학부생 여러분의 많은 관심과 참여 부탁드립니다. 참가 신청서는 아래 아시아언어문명학부 홈페이지를 통해 다운로드 받으실 수 있습니다. 아시아언어문명학부 홈페이지 https://asia.snu.ac.kr/%ea%b3% b5%ec%a7%80%ec%82%ac%ed%95%ad/ ?mod=document&uid=754 감사합니다. [캠프 상세 안내] -일시: 2027년 1월 26일(화) ~ 2월 3일(수), 오전 9:30 ~ 오후 16:15 (평일 7일간) -장소: 서울대학교 인문대학 내 강의실(추후 재안내 예정) -대상: 일본어 및 일본 문화에 관심이 있는 서울대학교 학부생 -진행 프로그램 1) 원어민 선생님 주도 수준별 일본어 수업(초급, 중급, 중상급 단계 구분) 2) 일본 문화와 관련된 활동(음식 체험, 영화 상영 등) * 캠프 분반 편성 과정에 별도의 시험이 있지 않습니다. * 캠프 첫날 수업 이후 레벨 이동 가능 -참가 신청 안내 1) 제출 서류 준비 후 김보성 조교 이메일로 제출 제출 서류는 아시아언어문명학부 홈페이지 내 \"2026학년도 아시아언어문명학부 동계 일본어 캠프 공지\"에 첨부되어 있습니다. 2) 신청기간: 2026년 11월 14일 토요일 ~ 11월 20일 금요일",
+      "evidence": {
+        "time_quote": "",
+        "place_quote": "서울대학교 인문대학 내 강의실(추후 재안내 예정)"
       }
     }
   ]
