@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:176255@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261130
 SUMMARY:「하루 400g\, 과일·채소 먹기 60일 챌린지(2기)」 참
@@ -28,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176255
 END:VEVENT
 BEGIN:VEVENT
 UID:177662@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261210
 SUMMARY:[보건진료소]2026년 겨울 금연클리닉 참여자 모집
@@ -39,71 +39,8 @@ DESCRIPTION:[보건진료소]2026년 겨울 금연클리닉 참여자 모
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177662
 END:VEVENT
 BEGIN:VEVENT
-UID:179084@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261120
-SUMMARY:프로네시스 나눔실천단 2026학년도 겨울 나눔교실 
- 모집
-LOCATION:
-DESCRIPTION:서울대학교 프로네시스 나눔실천단에서 ★2026
- 학년도 겨울 나눔교실★에 참여할 봉사자를 모집합니다
- !!\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179084
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179084
-END:VEVENT
-BEGIN:VEVENT
-UID:179225@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261120
-SUMMARY:학업 미루기 개선을 위한 인지행동치료(CBT) 프로그
- 램 참여자 모집 안내
-LOCATION:
-DESCRIPTION:학업 미루기 개선을 위한 인지행동치료 프로그
- 램의 참여자를 모집합니다.\n원문: https://www.snu.ac.kr/snunow
- /events?md=v&bbsidx=179225
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179225
-END:VEVENT
-BEGIN:VEVENT
-UID:179618@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261121
-SUMMARY:2026학년도 동계 일본어 캠프 안내
-LOCATION:서울대학교 인문대학 내 강의실
-DESCRIPTION:2026학년도 동계 일본어 캠프 안내\n원문: https://w
- ww.snu.ac.kr/snunow/events?md=v&bbsidx=179618
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179618
-END:VEVENT
-BEGIN:VEVENT
-UID:179525@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;TZID=Asia/Seoul:20261119T160000
-DTEND;TZID=Asia/Seoul:20261119T170000
-SUMMARY:[해피아워]SNU OGA_HAPPY HOUR (2026-11-19\, Thu\, 16:00~17:00) I
- nvitation (2026 Fall)
-LOCATION:국제처 1층 라운지(152동\, CJ International Center)
-DESCRIPTION:2026학년도 2학기 OGA HAPPY HOUR가 이번 주에도 계속
-  진행됩니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx
- =179525
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179525
-END:VEVENT
-BEGIN:VEVENT
-UID:179516@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;TZID=Asia/Seoul:20261120T180000
-DTEND;TZID=Asia/Seoul:20261120T190000
-SUMMARY:[SNU 80: The OGA Chapter]SISA 2nd Homecoming: The SISA Soirée (Nov
- . 20)
-LOCATION:서울대학교 국제처(152동)
-DESCRIPTION:서울대학교 외국인학생회(SISA)에서 두 번째 홈
- 커밍 행사 「The SISA Soirée: Stories Beyond SNU」를 개최합니
- 다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179516
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179516
-END:VEVENT
-BEGIN:VEVENT
 UID:179771@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;TZID=Asia/Seoul:20261125T130000
 DTEND;TZID=Asia/Seoul:20261125T174000
 SUMMARY:SNU PENTA Build-up 멘토링 성과공유회에 초대합니다(11.
@@ -117,7 +54,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179771
 END:VEVENT
 BEGIN:VEVENT
 UID:179900@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;TZID=Asia/Seoul:20261126T140000
 DTEND;TZID=Asia/Seoul:20261126T170000
 SUMMARY:SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26\, Thu\, 14:00–17:00

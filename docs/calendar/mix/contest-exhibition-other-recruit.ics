@@ -16,7 +16,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:176327@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20270901
 SUMMARY:Nature Masterclasses SNU 프로그램 네이처가 만든 연구 
@@ -28,21 +28,8 @@ DESCRIPTION:Nature Masterclasses SNU 프로그램 네이처가 만든 연
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176327
 END:VEVENT
 BEGIN:VEVENT
-UID:174821@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20261123
-SUMMARY:[서울대미술관] 〈일상의 이미지\, 어떻게 말을 거
- 는가〉 전시 안내
-LOCATION:서울대학교미술관 2~3F 전시실 1~4
-DESCRIPTION:[서울대미술관] 〈일상의 이미지\, 어떻게 말을 
- 거는가〉 전시 안내드립니다.\n원문: https://www.snu.ac.kr/snu
- now/events?md=v&bbsidx=174821
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=174821
-END:VEVENT
-BEGIN:VEVENT
 UID:176255@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261130
 SUMMARY:「하루 400g\, 과일·채소 먹기 60일 챌린지(2기)」 참
@@ -54,32 +41,8 @@ DESCRIPTION:「하루 400g\, 과일·채소 먹기 60일 챌린지」 참
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176255
 END:VEVENT
 BEGIN:VEVENT
-UID:174947@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261125
-SUMMARY:제14기 평화아카데미 수강생 모집
-LOCATION:
-DESCRIPTION:제14기 평화아카데미 수강생 모집\n원문: https://w
- ww.snu.ac.kr/snunow/events?md=v&bbsidx=174947
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=174947
-END:VEVENT
-BEGIN:VEVENT
-UID:174155@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261123
-SUMMARY:서울대학교 개교 80주년 기념전 《새로운 미래 (New 
- Horizons)》
-LOCATION:서울대학교미술관
-DESCRIPTION:서울대학교 개교 80주년 기념전 《새로운 미래 (
- New Horizons)》\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=
- 174155
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=174155
-END:VEVENT
-BEGIN:VEVENT
 UID:176045@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20270127
 SUMMARY:[서울대학교]바이오최고경영자과정(Bio-CEO) 제32기 
@@ -93,7 +56,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
 END:VEVENT
 BEGIN:VEVENT
 UID:176861@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261212
 SUMMARY:〈중앙도서관〉 개교 80주년 기념 총동창회와 함께
@@ -106,7 +69,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176861
 END:VEVENT
 BEGIN:VEVENT
 UID:176558@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261128
 SUMMARY:[스포츠진흥원]2026학년도 서울대학교 종합체육대
@@ -119,7 +82,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176558
 END:VEVENT
 BEGIN:VEVENT
 UID:178820@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261130
 SUMMARY:SNU Commons 융합 미디어 작품 공모전 참가 안내
@@ -133,7 +96,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178820
 END:VEVENT
 BEGIN:VEVENT
 UID:177662@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261210
 SUMMARY:[보건진료소]2026년 겨울 금연클리닉 참여자 모집
@@ -144,21 +107,8 @@ DESCRIPTION:[보건진료소]2026년 겨울 금연클리닉 참여자 모
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177662
 END:VEVENT
 BEGIN:VEVENT
-UID:179084@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261120
-SUMMARY:프로네시스 나눔실천단 2026학년도 겨울 나눔교실 
- 모집
-LOCATION:
-DESCRIPTION:서울대학교 프로네시스 나눔실천단에서 ★2026
- 학년도 겨울 나눔교실★에 참여할 봉사자를 모집합니다
- !!\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179084
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179084
-END:VEVENT
-BEGIN:VEVENT
 UID:179591@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261124
 SUMMARY:[SNU Commons 중앙도서관]「AI Insight: 상상으로 잇는 관
@@ -173,7 +123,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179591
 END:VEVENT
 BEGIN:VEVENT
 UID:178934@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261127
 SUMMARY:SNU E&I X SNAAC 더 비기닝 아이디어톤 모집
@@ -186,7 +136,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178934
 END:VEVENT
 BEGIN:VEVENT
 UID:179009@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270201
 SUMMARY:해외 인턴십 및 취업 지원 프로그램 참여자 모집
@@ -198,32 +148,8 @@ DESCRIPTION:서울대학교 학생들의 글로벌 진출을 지원하기
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179009
 END:VEVENT
 BEGIN:VEVENT
-UID:179225@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261120
-SUMMARY:학업 미루기 개선을 위한 인지행동치료(CBT) 프로그
- 램 참여자 모집 안내
-LOCATION:
-DESCRIPTION:학업 미루기 개선을 위한 인지행동치료 프로그
- 램의 참여자를 모집합니다.\n원문: https://www.snu.ac.kr/snunow
- /events?md=v&bbsidx=179225
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179225
-END:VEVENT
-BEGIN:VEVENT
-UID:179618@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261121
-SUMMARY:2026학년도 동계 일본어 캠프 안내
-LOCATION:서울대학교 인문대학 내 강의실
-DESCRIPTION:2026학년도 동계 일본어 캠프 안내\n원문: https://w
- ww.snu.ac.kr/snunow/events?md=v&bbsidx=179618
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179618
-END:VEVENT
-BEGIN:VEVENT
 UID:179234@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261128
 SUMMARY:[중앙도서관]제30회 중앙도서관 작은 전시회 「2026 
@@ -236,7 +162,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179234
 END:VEVENT
 BEGIN:VEVENT
 UID:179990@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261205
 SUMMARY:2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내
@@ -247,7 +173,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179990
 END:VEVENT
 BEGIN:VEVENT
 UID:179615@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261201
 SUMMARY:2027학년도 LnL 멘토(학부 재학생) 모집 공고
@@ -257,47 +183,8 @@ DESCRIPTION:2027학년도 LnL 멘토(학부 재학생) 모집 공고\n원
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179615
 END:VEVENT
 BEGIN:VEVENT
-UID:179525@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;TZID=Asia/Seoul:20261119T160000
-DTEND;TZID=Asia/Seoul:20261119T170000
-SUMMARY:[해피아워]SNU OGA_HAPPY HOUR (2026-11-19\, Thu\, 16:00~17:00) I
- nvitation (2026 Fall)
-LOCATION:국제처 1층 라운지(152동\, CJ International Center)
-DESCRIPTION:2026학년도 2학기 OGA HAPPY HOUR가 이번 주에도 계속
-  진행됩니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx
- =179525
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179525
-END:VEVENT
-BEGIN:VEVENT
-UID:179390@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;TZID=Asia/Seoul:20261120T160000
-DTEND;TZID=Asia/Seoul:20261120T183000
-SUMMARY:제34회 서울대학교 기계공학부 창의공학설계 로보
- 콘 2026 개최
-LOCATION:서울대학교 해동첨단공학관(303동) 2층 메인홀
-DESCRIPTION:서울대학교 기계공학부에서 '창의공학설계 로
- 보콘 2026' 행사에 여러분을 초대합니다.\n원문: https://www.
- snu.ac.kr/snunow/events?md=v&bbsidx=179390
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179390
-END:VEVENT
-BEGIN:VEVENT
-UID:179516@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;TZID=Asia/Seoul:20261120T180000
-DTEND;TZID=Asia/Seoul:20261120T190000
-SUMMARY:[SNU 80: The OGA Chapter]SISA 2nd Homecoming: The SISA Soirée (Nov
- . 20)
-LOCATION:서울대학교 국제처(152동)
-DESCRIPTION:서울대학교 외국인학생회(SISA)에서 두 번째 홈
- 커밍 행사 「The SISA Soirée: Stories Beyond SNU」를 개최합니
- 다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179516
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179516
-END:VEVENT
-BEGIN:VEVENT
 UID:179549@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;TZID=Asia/Seoul:20261123T130000
 DTEND;TZID=Asia/Seoul:20261123T140000
 SUMMARY:[경력개발센터]국방과학연구소 채용설명회 안내(11
@@ -310,7 +197,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179549
 END:VEVENT
 BEGIN:VEVENT
 UID:179771@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;TZID=Asia/Seoul:20261125T130000
 DTEND;TZID=Asia/Seoul:20261125T174000
 SUMMARY:SNU PENTA Build-up 멘토링 성과공유회에 초대합니다(11.
@@ -324,7 +211,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179771
 END:VEVENT
 BEGIN:VEVENT
 UID:179825@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;TZID=Asia/Seoul:20261125T180000
 DTEND;TZID=Asia/Seoul:20261125T210000
 SUMMARY:「제1회 과학데이터혁신 경진대회」 최종 발표 · 
@@ -338,7 +225,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179825
 END:VEVENT
 BEGIN:VEVENT
 UID:179900@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;TZID=Asia/Seoul:20261126T140000
 DTEND;TZID=Asia/Seoul:20261126T170000
 SUMMARY:SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26\, Thu\, 14:00–17:00
@@ -349,8 +236,19 @@ DESCRIPTION:SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26\, Thu\, 14:00–1
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179900
 END:VEVENT
 BEGIN:VEVENT
+UID:180098@snu-events
+DTSTAMP:20261129T053101Z
+DTSTART;TZID=Asia/Seoul:20261202T140000
+DTEND;TZID=Asia/Seoul:20261202T150000
+SUMMARY:AI Agent Grand Battle 2026 – AI 에이전트들의 지능 대결
+LOCATION:220동 201호
+DESCRIPTION:AI Agent Grand Battle 2026\n원문: https://www.snu.ac.kr/snuno
+ w/events?md=v&bbsidx=180098
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180098
+END:VEVENT
+BEGIN:VEVENT
 UID:179897@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:베리타스 실천: 눈과 마음 2026 《나란히 다르게》
@@ -360,21 +258,8 @@ DESCRIPTION:베리타스 실천: 눈과 마음 2026 《나란히 다르게
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179897
 END:VEVENT
 BEGIN:VEVENT
-UID:174146@snu-events
-DTSTAMP:20261125T210003Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20270101
-SUMMARY:규장각한국학연구원 개교 80주년 기념 특별전 <250
- 년의 뜻\, 80년의 길>
-LOCATION:규장각한국학연구원(103동)
-DESCRIPTION:규장각한국학연구원 개교 80주년 기념 특별전 
- 〈250년의 뜻\, 80년의 길〉\n원문: https://www.snu.ac.kr/snunow/e
- vents?md=v&bbsidx=174146
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=174146
-END:VEVENT
-BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261125T210003Z
+DTSTAMP:20261129T053101Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집
