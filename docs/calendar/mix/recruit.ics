@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:176327@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20270901
 SUMMARY:Nature Masterclasses SNU 프로그램 네이처가 만든 연구 
@@ -28,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176327
 END:VEVENT
 BEGIN:VEVENT
 UID:176045@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20270127
 SUMMARY:[서울대학교]바이오최고경영자과정(Bio-CEO) 제32기 
@@ -42,7 +42,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
 END:VEVENT
 BEGIN:VEVENT
 UID:179009@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270201
 SUMMARY:해외 인턴십 및 취업 지원 프로그램 참여자 모집
@@ -55,7 +55,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179009
 END:VEVENT
 BEGIN:VEVENT
 UID:179990@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261205
 SUMMARY:2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내
@@ -66,7 +66,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179990
 END:VEVENT
 BEGIN:VEVENT
 UID:179615@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261201
 SUMMARY:2027학년도 LnL 멘토(학부 재학생) 모집 공고
@@ -76,8 +76,33 @@ DESCRIPTION:2027학년도 LnL 멘토(학부 재학생) 모집 공고\n원
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179615
 END:VEVENT
 BEGIN:VEVENT
+UID:180197@snu-events
+DTSTAMP:20261201T210003Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261222
+SUMMARY:2026 동계 아랍어 캠프 참가자 모집
+LOCATION:
+DESCRIPTION:아랍어캠프는 단기간에 어학연수에 준하는 학
+ 습 효과를 누릴 수 있는 집중 아랍어 학습 프로그램입니
+ 다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
+END:VEVENT
+BEGIN:VEVENT
+UID:180218@snu-events
+DTSTAMP:20261201T210003Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261221
+SUMMARY:서울대학교 데이터사이언스대학원 2027년도 겨울방
+ 학·상반기 Research Intern 모집
+LOCATION:
+DESCRIPTION:서울대학교 데이터사이언스대학원(GSDS)에서 2027
+ 년도 겨울방학·상반기 Research Intern을 아래와 같이 모집
+ 합니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180218
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180218
+END:VEVENT
+BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집

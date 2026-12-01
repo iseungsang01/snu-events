@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:178559@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261130
 SUMMARY:퍼포먼스\, 무용\, 연극을 아우르는 국제 예술축제\
@@ -29,7 +29,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
 END:VEVENT
 BEGIN:VEVENT
 UID:178859@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261128
 SUMMARY:서울대 구성원을 위한_즉흥공감극장_알고리즘과 
@@ -43,7 +43,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178859
 END:VEVENT
 BEGIN:VEVENT
 UID:179915@snu-events
-DTSTAMP:20261201T002330Z
+DTSTAMP:20261201T210003Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:예술의 전당 「드보르작의 신세계로부터」 를 중
@@ -53,5 +53,59 @@ DESCRIPTION:예술의 전당 「드보르작의 신세계로부터」 를
  중앙도서관에서 만나보세요\n원문: https://www.snu.ac.kr/snuno
  w/events?md=v&bbsidx=179915
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179915
+END:VEVENT
+BEGIN:VEVENT
+UID:180305@snu-events
+DTSTAMP:20261201T210003Z
+DTSTART;TZID=Asia/Seoul:20261203T110000
+DTEND;TZID=Asia/Seoul:20261203T120000
+SUMMARY:〈창의적 사고와 표현: 음악과 철학〉 기말 공개 
+ 발표회에 여러분을 초대합니다! (※ 2026.12.3.(목) 11:00)
+LOCATION:서울대학교 83동 506호
+DESCRIPTION:학부대학 개설 교과목 〈 창의적 사고와 표현: 
+ 음악과 철학 〉에서 2026학년도 2학기 기말 공개 발표회
+ 를 진행합니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
+ idx=180305
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180305
+END:VEVENT
+BEGIN:VEVENT
+UID:180269@snu-events
+DTSTAMP:20261201T210003Z
+DTSTART;TZID=Asia/Seoul:20261207T103000
+DTEND;TZID=Asia/Seoul:20261207T121000
+SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
+ 실천〉 공개 발표(12.7.(월) 10:30 / 14동 인문소극장)
+LOCATION:서울대학교 인문대학 14동 지하1층 인문소극장
+DESCRIPTION:2026학년도 2학기 〈 베리타스 실천: 연극적 표현
+ 과 실천 〉 수업의 기말 공개 발표회에 여러분을 초대합
+ 니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
+END:VEVENT
+BEGIN:VEVENT
+UID:180188@snu-events
+DTSTAMP:20261201T210003Z
+DTSTART;TZID=Asia/Seoul:20261210T160000
+DTEND;TZID=Asia/Seoul:20261210T170000
+SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
+ rt 〈포르테피아노\, 시간의 음악〉
+LOCATION:서울대학교 콘서트홀
+DESCRIPTION:서울대학교 음악대학 역사주의 연주실제(HIP) 클
+ 래스의 네 번째 정기 연주회\, 〈 제4회 HIP Class Concert : 
+ 포르테피아노\, 시간의 음악 〉에 여러분을 초대합니다.
+ \n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
+END:VEVENT
+BEGIN:VEVENT
+UID:180272@snu-events
+DTSTAMP:20261201T210003Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
+ 《BBUREKA : NOISE CITY》
+LOCATION:서울대학교 68동 제1파워플랜트
+DESCRIPTION:《BBUREKA : NOISE CITY》는 도시의 소음을 음악으로 
+ 재구성하는 실험적 사운드 퍼포먼스입니다.\n원문: https:
+ //www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
 END:VEVENT
 END:VCALENDAR
