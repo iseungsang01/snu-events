@@ -15,103 +15,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:176327@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20270901
-SUMMARY:Nature Masterclasses SNU 프로그램 네이처가 만든 연구 
- 역량 강화 강좌 안내
-LOCATION:온라인(Nature Masterclasses On-demand)
-DESCRIPTION:Nature Masterclasses SNU 프로그램 네이처가 만든 연
- 구 역량 강화 강좌 안내\n원문: https://www.snu.ac.kr/snunow/even
- ts?md=v&bbsidx=176327
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176327
-END:VEVENT
-BEGIN:VEVENT
-UID:176255@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261130
-SUMMARY:「하루 400g\, 과일·채소 먹기 60일 챌린지(2기)」 참
- 여자 모집
-LOCATION:
-DESCRIPTION:「하루 400g\, 과일·채소 먹기 60일 챌린지」 참
- 여자 모집\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176
- 255
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176255
-END:VEVENT
-BEGIN:VEVENT
-UID:176045@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20270127
-SUMMARY:[서울대학교]바이오최고경영자과정(Bio-CEO) 제32기 
- 모집 안내
-LOCATION:서울대학교 호암교수회관
-DESCRIPTION:서울대학교 생명공학공동연구원은 바이오 산업
- 의 미래를 함께 이끌어갈 리더를 대상으로 「서울대학
- 교 바이오최고경영자과정(Bio-CEO) 제32기」를 개설합니다
- .\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
-END:VEVENT
-BEGIN:VEVENT
-UID:177509@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261128
-SUMMARY:[연합전공 정치경제철학]26-2 시장과 윤리 특강시리
- 즈
-LOCATION:서울대학교 43-1동 301호
-DESCRIPTION:서울대학교 분배정의연구센터와 인문대 연합전
- 공 정치경제철학이 공동으로 주최하는 [시장과 윤리 특
- 강시리즈]가 오는 10월 16일 금요일부터 4회에 걸쳐 진행
- 됩니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177509
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177509
-END:VEVENT
-BEGIN:VEVENT
-UID:176558@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261128
-SUMMARY:[스포츠진흥원]2026학년도 서울대학교 종합체육대
- 회 개최 안내
-LOCATION:종합운동장\, 보조운동장\, 종합체육관\, 기숙사삼
- 거리 풋살장\, 본부 테니스코트
-DESCRIPTION:2026학년도 서울대학교 종합체육대회 개최 안내\
- n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176558
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176558
-END:VEVENT
-BEGIN:VEVENT
-UID:176813@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261203
-SUMMARY:사회과학연구원 고전강좌(26-2학기) 일정 안내
-LOCATION:우석경제관 504호 (223동 504호)
-DESCRIPTION:서울대학교 사회과학연구원은 유수 학자들의 
- 시선을 통해 사회과학의 고전을 재조명하는 강좌를 매 
- 학기 진행하고 있습니다. 이번 2026년 2학기 고전강좌는 
- 아래와 같이 진행될 예정이니 많은 참여 부탁드립니다.\
- n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176813
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176813
-END:VEVENT
-BEGIN:VEVENT
-UID:177542@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261203
-SUMMARY:SNU 창의적 프레젠테이션 역량 강화 워크숍 신청 안
- 내(10월~12월)
-LOCATION:
-DESCRIPTION:커뮤니케이션 능력 함양을 위해 학부대학 교수
- 학습개발센터에서 운영하는「SNU 창의적 프레젠테이션 
- 역량 강화 워크숍」을 안내드립니다.\n원문: https://www.snu
- .ac.kr/snunow/events?md=v&bbsidx=177542
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177542
-END:VEVENT
-BEGIN:VEVENT
 UID:178820@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261130
 SUMMARY:SNU Commons 융합 미디어 작품 공모전 참가 안내
@@ -124,33 +29,8 @@ DESCRIPTION:중앙도서관은 SNU Commons의 비전에 따라 학생들이
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178820
 END:VEVENT
 BEGIN:VEVENT
-UID:177470@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261215
-SUMMARY:[철학사상연구소]AI 강연시리즈 「AI 시대의 삶을 
- 다시 생각하기」 개최
-LOCATION:서울대 철학사상연구소 6동 403호
-DESCRIPTION:서울대학교 철학사상연구소에서 여러분을 AI 강
- 연시리즈 「AI 시대의 삶을 다시 생각하기」에 초대합니
- 다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177470
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177470
-END:VEVENT
-BEGIN:VEVENT
-UID:177662@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261210
-SUMMARY:[보건진료소]2026년 겨울 금연클리닉 참여자 모집
-LOCATION:
-DESCRIPTION:[보건진료소]2026년 겨울 금연클리닉 참여자 모
- 집 "오늘도 금연!"\n원문: https://www.snu.ac.kr/snunow/events?md=v&
- bbsidx=177662
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177662
-END:VEVENT
-BEGIN:VEVENT
 UID:178934@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261127
 SUMMARY:SNU E&I X SNAAC 더 비기닝 아이디어톤 모집
@@ -163,7 +43,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178934
 END:VEVENT
 BEGIN:VEVENT
 UID:179009@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270201
 SUMMARY:해외 인턴십 및 취업 지원 프로그램 참여자 모집
@@ -176,7 +56,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179009
 END:VEVENT
 BEGIN:VEVENT
 UID:179330@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261221
 SUMMARY:2026 문학창작워크숍 수강생 모집
@@ -187,7 +67,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179330
 END:VEVENT
 BEGIN:VEVENT
 UID:178667@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261201
 SUMMARY:[연계전공 러시아학]"동유럽 문학 특강: 동유럽 소
@@ -202,7 +82,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178667
 END:VEVENT
 BEGIN:VEVENT
 UID:179990@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261205
 SUMMARY:2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내
@@ -213,7 +93,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179990
 END:VEVENT
 BEGIN:VEVENT
 UID:179426@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261208
 SUMMARY:제148회 규장각 컬로퀴엄: Kyrie Vermette
@@ -226,7 +106,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179426
 END:VEVENT
 BEGIN:VEVENT
 UID:179615@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261201
 SUMMARY:2027학년도 LnL 멘토(학부 재학생) 모집 공고
@@ -237,7 +117,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179615
 END:VEVENT
 BEGIN:VEVENT
 UID:179792@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261201
 SUMMARY:[에너지신산업 혁신융합대학사업단]R프로그램 단
@@ -252,7 +132,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179792
 END:VEVENT
 BEGIN:VEVENT
 UID:180197@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026 동계 아랍어 캠프 참가자 모집
@@ -263,173 +143,8 @@ DESCRIPTION:아랍어캠프는 단기간에 어학연수에 준하는 학
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
 END:VEVENT
 BEGIN:VEVENT
-UID:178676@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T120000
-DTEND;TZID=Asia/Seoul:20261125T130000
-SUMMARY:[보건진료소]관악건강특강 - 탈모증의 진단과 치료
-LOCATION:관악캠퍼스 예술복합연구동 오디토리움(74동 201호
- )
-DESCRIPTION:[보건진료소]관악건강특강 - 탈모증의 진단과 
- 치료\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178676
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178676
-END:VEVENT
-BEGIN:VEVENT
-UID:179180@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T140000
-DTEND;TZID=Asia/Seoul:20261125T170000
-SUMMARY:서울대학교 인권센터·젠더연구소 학술회의 〈AI 
- 개발의 생태적 비용〉
-LOCATION:서울대학교 아시아연구소 삼익홀
-DESCRIPTION:서울대학교 인권센터·젠더연구소 학술회의 〈A
- I 개발의 생태적 비용〉\n원문: https://www.snu.ac.kr/snunow/even
- ts?md=v&bbsidx=179180
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179180
-END:VEVENT
-BEGIN:VEVENT
-UID:179216@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T140000
-DTEND;TZID=Asia/Seoul:20261125T155000
-SUMMARY:[국가미래전략원 글로벌 한국 클러스터]"광복 100주
- 년\, 한국의 중장기 외교안보전략" 11/25 (수) 공개포럼 안
- 내
-LOCATION:서울대학교 우석경제관(223동) 504호
-DESCRIPTION:서울대학교 국가미래전략원 글로벌 한국 클러
- 스터는 2045년을 준비하는 「광복 100주년\, 한국의 중장
- 기 외교안보전략」 공개포럼을 개최합니다.\n원문: https:
- //www.snu.ac.kr/snunow/events?md=v&bbsidx=179216
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179216
-END:VEVENT
-BEGIN:VEVENT
-UID:179285@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T120000
-DTEND;TZID=Asia/Seoul:20261125T133000
-SUMMARY:사회과학연구원 월례세미나 “결혼과 가족 재생산
- : 부모 자산과 배우자 가족배경에 대한 선호” (권오재 
- 교수)
-LOCATION:우석경제관 504호
-DESCRIPTION:서울대학교 사회과학연구원은 매 정규학기마다
-  대학 신임교원 및 저명학자를 초청하여 월례세미나를 
- 운영하고 있습니다.\n원문: https://www.snu.ac.kr/snunow/events?md
- =v&bbsidx=179285
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179285
-END:VEVENT
-BEGIN:VEVENT
-UID:179414@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T100000
-DTEND;TZID=Asia/Seoul:20261125T170000
-SUMMARY:[차세대반도체]2026 SNU AI Semiconductor Forum 개최 안내
-LOCATION:서울대학교 38동 글로벌공학교육센터 5층 대강당
-DESCRIPTION:2026 서울대학교 AI반도체 포럼이 오는 11월 25일 
- 수요일에 개최됩니다.\n원문: https://www.snu.ac.kr/snunow/events
- ?md=v&bbsidx=179414
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179414
-END:VEVENT
-BEGIN:VEVENT
-UID:179441@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T184500
-DTEND;TZID=Asia/Seoul:20261125T210000
-SUMMARY:[학부대학X일본연구소](11/25) 일본 생활세계 탐구교
- 실 공개특강
-LOCATION:서울대 국제대학원 140-2동 202호
-DESCRIPTION:"일본 생활세계 탐구교실"은 일본연구소에서 매
- 회 교내외의 일본 전문가를 초청하여\, 일본 관련 다양
- 하고 흥미로운 주제로 진행하는 강연입니다. 서울대학
- 교 학부생이라면 누구나 일본 생활세계 탐구교실의 강
- 연을 신청하여 들으\n원문: https://www.snu.ac.kr/snunow/events?md
- =v&bbsidx=179441
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179441
-END:VEVENT
-BEGIN:VEVENT
-UID:179552@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T120000
-DTEND;TZID=Asia/Seoul:20261125T130000
-SUMMARY:법\, 인문학\, 인공지능 스터디 그룹 에레혼(Erewhon) 
- #25(11/25)
-LOCATION:온라인(Zoom)
-DESCRIPTION:법\, 인문학\, 인공지능 스터디 그룹 에레혼 (Erew
- hon: An Interdisciplinary Reading Group on Law\, Humanities\, and AI) #25 
- 모임을 진행하니 많은 관심과 참여\n원문: https://www.snu.ac
- .kr/snunow/events?md=v&bbsidx=179552
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179552
-END:VEVENT
-BEGIN:VEVENT
-UID:179678@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T120000
-DTEND;TZID=Asia/Seoul:20261125T130000
-SUMMARY:간호플러스세미나 안내 AI 기반 노인 돌봄서비스의
-  건강효과
-LOCATION:서울대학교 간호대학 본관 408호
-DESCRIPTION:간호플러스세미나 안내 AI 기반 노인 돌봄서비
- 스의 건강효과\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsi
- dx=179678
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179678
-END:VEVENT
-BEGIN:VEVENT
-UID:179771@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T130000
-DTEND;TZID=Asia/Seoul:20261125T174000
-SUMMARY:SNU PENTA Build-up 멘토링 성과공유회에 초대합니다(11.
- 25.)
-LOCATION:서울대학교 시흥캠퍼스 교육협력동 2층 컨벤션홀
-DESCRIPTION:서울대학교 대학원생 창업팀의 도전과 성과를 
- 나누는 「SNU PENTA Build-up 멘토링 성과공유회」 에 여러분
- 을 초대합니다!\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
- idx=179771
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179771
-END:VEVENT
-BEGIN:VEVENT
-UID:179789@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T133000
-DTEND;TZID=Asia/Seoul:20261125T174000
-SUMMARY:[언론정보연구소]11월 25일 (수) 세미나 〈AI 서비스
- 와 아동·청소년 보호〉 안내
-LOCATION:서울대학교 법학전문대학원 15-1동 303호
-DESCRIPTION:11월 25일(수) 열리는 세미나 〈 AI 서비스와 아동
- ·청소년 보호 〉에 대해 안내드립니다.\n원문: https://www.
- snu.ac.kr/snunow/events?md=v&bbsidx=179789
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179789
-END:VEVENT
-BEGIN:VEVENT
-UID:179825@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T180000
-DTEND;TZID=Asia/Seoul:20261125T210000
-SUMMARY:「제1회 과학데이터혁신 경진대회」 최종 발표 · 
- 시상식에 초대합니다
-LOCATION:서울대학교 25-1동 국제회의실
-DESCRIPTION:서울대학교 과학데이터혁신연구소와 G-램프(LAMP
- ) 사업단이 공동 개최하는 「제1회 과학데이터혁신 경진
- 대회」 최종 발표 · 시상식에 여러분을 초대합니다.\n원
- 문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179825
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179825
-END:VEVENT
-BEGIN:VEVENT
-UID:179864@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;TZID=Asia/Seoul:20261125T090000
-DTEND;TZID=Asia/Seoul:20261125T103000
-SUMMARY:SNUDataScienceSeminar 11.25(수)9시: China's AI Industry\, Legend 
- Capital 박준성 대표
-LOCATION:온라인(Zoom)
-DESCRIPTION:이번 주 데이터사이언스 세미나 연사는 중국의 
- 대표적인 벤처캐피털 기업 Legend Capital의 공동 CIO인 박준
- 성 대표입니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
- idx=179864
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179864
-END:VEVENT
-BEGIN:VEVENT
 UID:180218@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261221
 SUMMARY:서울대학교 데이터사이언스대학원 2027년도 겨울방
@@ -442,7 +157,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180218
 END:VEVENT
 BEGIN:VEVENT
 UID:178853@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T190000
 DTEND;TZID=Asia/Seoul:20261126T210000
 SUMMARY:"책임을 묻는 法\, 학습하는 社會: 반복되는 재난과
@@ -454,7 +169,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178853
 END:VEVENT
 BEGIN:VEVENT
 UID:178913@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T093000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:2026 SNU 그랜드퀘스트 챌린지 콜로퀴엄
@@ -466,7 +181,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178913
 END:VEVENT
 BEGIN:VEVENT
 UID:179129@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T120000
 DTEND;TZID=Asia/Seoul:20261126T130000
 SUMMARY:🍀COSS그린바이오🍀 제6회 그린백세미나 안내 (※
@@ -479,7 +194,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179129
 END:VEVENT
 BEGIN:VEVENT
 UID:179417@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[국가미래전략원]2026 K-GX FORUM: 한국형 녹색대전환 
@@ -492,7 +207,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179417
 END:VEVENT
 BEGIN:VEVENT
 UID:179528@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T140000
 DTEND;TZID=Asia/Seoul:20261126T170000
 SUMMARY:[서울대기술지주]AI와 함께 만들어보는 창업로드맵
@@ -505,7 +220,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179528
 END:VEVENT
 BEGIN:VEVENT
 UID:179690@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T140000
 DTEND;TZID=Asia/Seoul:20261126T170000
 SUMMARY:"보호지역 지속가능관광의 세계적 도약: 첨단기술
@@ -518,7 +233,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179690
 END:VEVENT
 BEGIN:VEVENT
 UID:179810@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T170000
 DTEND;TZID=Asia/Seoul:20261126T183000
 SUMMARY:[제43차 평화학포럼]〈생물다양성 보전과 평화〉 - 
@@ -533,7 +248,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179810
 END:VEVENT
 BEGIN:VEVENT
 UID:179861@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T113000
 DTEND;TZID=Asia/Seoul:20261126T125000
 SUMMARY:연구총서 Book Talk 개최 안내(2026년 11월 26일)
@@ -545,7 +260,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179861
 END:VEVENT
 BEGIN:VEVENT
 UID:179900@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261126T140000
 DTEND;TZID=Asia/Seoul:20261126T170000
 SUMMARY:SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26\, Thu\, 14:00–17:00
@@ -557,7 +272,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179900
 END:VEVENT
 BEGIN:VEVENT
 UID:178583@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T100000
 DTEND;TZID=Asia/Seoul:20261127T113000
 SUMMARY:[SNUCKS]Riding the Korean Wave in China: The Afterlives of Korea Sc
@@ -570,7 +285,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178583
 END:VEVENT
 BEGIN:VEVENT
 UID:178799@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T100000
 DTEND;TZID=Asia/Seoul:20261127T120000
 SUMMARY:규장각 특별 한국학 워크숍: 불교와 ‘힙’ 사이
@@ -582,7 +297,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178799
 END:VEVENT
 BEGIN:VEVENT
 UID:178925@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T180000
 DTEND;TZID=Asia/Seoul:20261127T194000
 SUMMARY:[서울대학교 의과대학 통일의학센터]제26회 통일 
@@ -598,7 +313,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178925
 END:VEVENT
 BEGIN:VEVENT
 UID:178949@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T133000
 DTEND;TZID=Asia/Seoul:20261127T174000
 SUMMARY:[언론정보연구소]11/27 (금) 국제학술대회 〈Technocult
@@ -612,7 +327,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178949
 END:VEVENT
 BEGIN:VEVENT
 UID:179222@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T140000
 DTEND;TZID=Asia/Seoul:20261127T170000
 SUMMARY:2026 Asian Residential Education Network(AREN) 국제 심포지엄 
@@ -627,7 +342,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179222
 END:VEVENT
 BEGIN:VEVENT
 UID:179423@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T110000
 DTEND;TZID=Asia/Seoul:20261127T130000
 SUMMARY:미국독립혁명과 근대세계의 격동: 라틴아메리카와
@@ -640,7 +355,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179423
 END:VEVENT
 BEGIN:VEVENT
 UID:179867@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T110000
 DTEND;TZID=Asia/Seoul:20261127T120000
 SUMMARY:2026 Data Science Colloquium:11.27.(금)11:00 김동수 교수
@@ -652,7 +367,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179867
 END:VEVENT
 BEGIN:VEVENT
 UID:179891@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:환경대학원 제268차 콜로키움 Who Holds the Keys? AI Power
@@ -665,7 +380,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179891
 END:VEVENT
 BEGIN:VEVENT
 UID:179981@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261127T160000
 DTEND;TZID=Asia/Seoul:20261127T183000
 SUMMARY:제272회 콜로퀴움 안내
@@ -676,7 +391,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179981
 END:VEVENT
 BEGIN:VEVENT
 UID:180200@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261205
 SUMMARY:첨단융합학부 창업 VC특강
@@ -688,7 +403,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180200
 END:VEVENT
 BEGIN:VEVENT
 UID:179807@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261128T140000
 DTEND;TZID=Asia/Seoul:20261128T163000
 SUMMARY:서울대에서 반달곰과 함께 살기 - 지리산 생태 활
@@ -704,7 +419,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179807
 END:VEVENT
 BEGIN:VEVENT
 UID:179546@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261130T183000
 DTEND;TZID=Asia/Seoul:20261130T193000
 SUMMARY:[서울대학교 창업 동아리 SNAAC](선착순 마감!!) 🍕 B
@@ -717,7 +432,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179546
 END:VEVENT
 BEGIN:VEVENT
 UID:179804@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261130T160000
 DTEND;TZID=Asia/Seoul:20261130T180000
 SUMMARY:언어연구소 제2차 언어학 전공 교수-학문후속세대 
@@ -731,7 +446,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179804
 END:VEVENT
 BEGIN:VEVENT
 UID:179984@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261130T130000
 DTEND;TZID=Asia/Seoul:20261130T180000
 SUMMARY:서울대-홋카이도대 학술교류워크숍 "SDGs 달성을 향
@@ -744,7 +459,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179984
 END:VEVENT
 BEGIN:VEVENT
 UID:180041@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261130T130000
 DTEND;TZID=Asia/Seoul:20261130T140000
 SUMMARY:SNUBIC Colloquium: 김성신 교수 초청 강연
@@ -755,7 +470,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180041
 END:VEVENT
 BEGIN:VEVENT
 UID:180065@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261130T123000
 DTEND;TZID=Asia/Seoul:20261130T133000
 SUMMARY:금융범죄 피해 예방 특강
@@ -766,7 +481,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180065
 END:VEVENT
 BEGIN:VEVENT
 UID:180080@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[연계전공 러시아학]"동유럽 문학 특강: 헝가리 문
@@ -783,7 +498,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180080
 END:VEVENT
 BEGIN:VEVENT
 UID:179564@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261201T150000
 DTEND;TZID=Asia/Seoul:20261201T170000
 SUMMARY:철학사상연구소 제263회 정례 콜로키움 개최(탄밍
@@ -796,7 +511,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179564
 END:VEVENT
 BEGIN:VEVENT
 UID:180059@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261201T115000
 DTEND;TZID=Asia/Seoul:20261201T130000
 SUMMARY:제1178회「정책&지식」포럼 개최 안내
@@ -807,7 +522,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180059
 END:VEVENT
 BEGIN:VEVENT
 UID:180092@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261201T180000
 DTEND;TZID=Asia/Seoul:20261201T190000
 SUMMARY:[2026 MD Winners Talk 3회]12/1(화) 개최
@@ -821,7 +536,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180092
 END:VEVENT
 BEGIN:VEVENT
 UID:180089@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261203
 SUMMARY:[서울대학교 의과대학 통일의학센터]한반도 결핵·
@@ -836,8 +551,21 @@ DESCRIPTION:오는 12월 1일(화)–2일(수)\, 통일부가 주최하고
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180089
 END:VEVENT
 BEGIN:VEVENT
+UID:180473@snu-events
+DTSTAMP:20261203T041341Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261221
+SUMMARY:[창업지원단]2026 하반기 VC 단기체험 캠프 참가자 
+ 모집
+LOCATION:오라카이 송도파크호텔(인천시 연수구 송도동)
+DESCRIPTION:스타트업 투자분석 과정을 체험할 수 있는 「202
+ 6 하반기 VC 단기체험 캠프」 참가자를 모집합니다.\n원
+ 문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180473
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180473
+END:VEVENT
+BEGIN:VEVENT
 UID:180278@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:SNU 연구실 안전 동영상 공모전
@@ -850,7 +578,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180278
 END:VEVENT
 BEGIN:VEVENT
 UID:179975@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T120000
 DTEND;TZID=Asia/Seoul:20261202T133000
 SUMMARY:사회과학연구원 고전강좌(12/2) “애덤스미스의 『
@@ -865,7 +593,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179975
 END:VEVENT
 BEGIN:VEVENT
 UID:180077@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T140000
 DTEND;TZID=Asia/Seoul:20261202T150000
 SUMMARY:제137차 월례집담회 역사연구소 "고전의 탄생\, 삼
@@ -878,7 +606,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180077
 END:VEVENT
 BEGIN:VEVENT
 UID:180098@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T140000
 DTEND;TZID=Asia/Seoul:20261202T150000
 SUMMARY:AI Agent Grand Battle 2026 – AI 에이전트들의 지능 대결
@@ -889,7 +617,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180098
 END:VEVENT
 BEGIN:VEVENT
 UID:180176@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T100000
 DTEND;TZID=Asia/Seoul:20261202T180000
 SUMMARY:[국제심포지엄]해방의 언어\, 통치의 기술: 동남아
@@ -903,7 +631,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180176
 END:VEVENT
 BEGIN:VEVENT
 UID:180215@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:[환경대학원 제269차 콜로키움]Urban cooling research and 
@@ -915,7 +643,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180215
 END:VEVENT
 BEGIN:VEVENT
 UID:180227@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T120000
 DTEND;TZID=Asia/Seoul:20261202T133000
 SUMMARY:2026. 12. 2.(수) SNU AI.MED Talks 26 - 25th Seminar (Harvard Medic
@@ -929,7 +657,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180227
 END:VEVENT
 BEGIN:VEVENT
 UID:180239@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:SNU OGA_HAPPY HOUR This Wednesday (Dec. 2) – Fuel Up for Finals!
@@ -941,7 +669,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180239
 END:VEVENT
 BEGIN:VEVENT
 UID:180308@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T103000
 SUMMARY:SNUDataScienceSeminar 12.2(수)9시: Learning Biochemistry from Par
@@ -955,7 +683,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180308
 END:VEVENT
 BEGIN:VEVENT
 UID:179144@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:서울대학교 역사학부\, 미국학연구소\, 아시아연구
@@ -972,7 +700,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179144
 END:VEVENT
 BEGIN:VEVENT
 UID:179582@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261203T150000
 DTEND;TZID=Asia/Seoul:20261203T180000
 SUMMARY:[서울대기술지주]VC 출신 심사역·변호사에게 배우
@@ -987,7 +715,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179582
 END:VEVENT
 BEGIN:VEVENT
 UID:179996@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261203T140000
 DTEND;TZID=Asia/Seoul:20261203T160000
 SUMMARY:『파친코』 저자 이민진 작가 초청 북토크 개최
@@ -998,7 +726,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179996
 END:VEVENT
 BEGIN:VEVENT
 UID:180083@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261203T170000
 DTEND;TZID=Asia/Seoul:20261203T190000
 SUMMARY:〈 제165회 예술문화연구소 콜로키움 〉
@@ -1011,7 +739,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180083
 END:VEVENT
 BEGIN:VEVENT
 UID:180095@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[SNU IIA]The 64th Global Prominence Seminar (GPS)
@@ -1022,8 +750,24 @@ DESCRIPTION:We are pleased to announce the upcoming session of the Global P
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180095
 END:VEVENT
 BEGIN:VEVENT
+UID:180479@snu-events
+DTSTAMP:20261203T041341Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261222
+SUMMARY:2026학년도 학부생 기초과학 첨단실험기자제체험 
+ 학생연구프로그램 모집 안내
+LOCATION:기초과학공동기기원(139동) 교육세미나실(2F 205호
+ 실) 및 해당 장비실
+DESCRIPTION:서울대학교 학부대학에서는 학생자율교육프로
+ 그램의 일환으로 기초과학공동기기원과 협력하여 학부
+ 생들에게 다양한 첨단실험장비를 직접 체험하고 이를 
+ 활용한 연구를 수행하는 기회를 제공하고자 합니다.\n원
+ 문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
+END:VEVENT
+BEGIN:VEVENT
 UID:179279@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261204T110000
 DTEND;TZID=Asia/Seoul:20261204T143000
 SUMMARY:기후·환경경제학 신진 학자 세미나 (12/4)
@@ -1036,7 +780,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179279
 END:VEVENT
 BEGIN:VEVENT
 UID:180047@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T160000
 SUMMARY:현대한국종합연구단 서사팀 연속 콜로키움 “온라
@@ -1049,7 +793,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180047
 END:VEVENT
 BEGIN:VEVENT
 UID:180086@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T130000
 SUMMARY:2026 세계 인권의 날 컨퍼런스: 인권과 AI
@@ -1064,7 +808,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180086
 END:VEVENT
 BEGIN:VEVENT
 UID:180170@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T170000
 SUMMARY:[국가미래전략원]「국가 첨단산업 메가프로젝트를
@@ -1077,7 +821,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180170
 END:VEVENT
 BEGIN:VEVENT
 UID:180206@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261204T110000
 DTEND;TZID=Asia/Seoul:20261204T123000
 SUMMARY:Aziz Rana (Boston College): "The American Revolution in Global Retr
@@ -1092,7 +836,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180206
 END:VEVENT
 BEGIN:VEVENT
 UID:180299@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261204T123000
 DTEND;TZID=Asia/Seoul:20261204T152000
 SUMMARY:2026 서울대학교 미술대학 조소과 심포지엄 「WHAT CO
@@ -1106,7 +850,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180299
 END:VEVENT
 BEGIN:VEVENT
 UID:179345@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261207T153000
 DTEND;TZID=Asia/Seoul:20261207T180000
 SUMMARY:서울대 과학학과 특별 콜로키움(토론토대 Elise K. Bu
@@ -1119,7 +863,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179345
 END:VEVENT
 BEGIN:VEVENT
 UID:180044@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261208T110000
 DTEND;TZID=Asia/Seoul:20261208T120000
 SUMMARY:서울대학교 개교 80주년 기념 간호대학 저명학자 
@@ -1132,7 +876,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180044
 END:VEVENT
 BEGIN:VEVENT
 UID:180173@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261208T160000
 DTEND;TZID=Asia/Seoul:20261208T180000
 SUMMARY:서울대학교 미래교육혁신센터 'AX 시대\, 교육의 대
@@ -1146,7 +890,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180173
 END:VEVENT
 BEGIN:VEVENT
 UID:180233@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261208T180000
 DTEND;TZID=Asia/Seoul:20261208T190000
 SUMMARY:김헌 교수와 함께 읽는 『오뒷세이아』 북토크 참
@@ -1158,8 +902,22 @@ DESCRIPTION:「작가와의 만남」 행사로 〈영화에서 원작으
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180233
 END:VEVENT
 BEGIN:VEVENT
+UID:180446@snu-events
+DTSTAMP:20261203T041341Z
+DTSTART;TZID=Asia/Seoul:20261208T115000
+DTEND;TZID=Asia/Seoul:20261208T130000
+SUMMARY:[한국정책지식센터]제1179회「정책&지식」포럼 개
+ 최 안내(12월 8일(화))
+LOCATION:서울대학교 행정대학원 57동 203호
+DESCRIPTION:서울대학교 행정대학원 한국정책지식센터는 오
+ 는 2026년 12월 8일(화)\, 제1179회「정책&지식」포럼을 개
+ 최합니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180
+ 446
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180446
+END:VEVENT
+BEGIN:VEVENT
 UID:179588@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261209T120000
 DTEND;TZID=Asia/Seoul:20261209T133000
 SUMMARY:“작동하는 신경 아비투스: fMRI와 전체 사회연결망
@@ -1176,7 +934,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179588
 END:VEVENT
 BEGIN:VEVENT
 UID:180221@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:에너지신산업 혁신융합대학 Energy Up! 역량강화 세
@@ -1190,7 +948,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180221
 END:VEVENT
 BEGIN:VEVENT
 UID:180251@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261209T160000
 DTEND;TZID=Asia/Seoul:20261209T180000
 SUMMARY:2026년 서울저널 특별 워크숍: 고등교육 시리즈 제2
@@ -1203,7 +961,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180251
 END:VEVENT
 BEGIN:VEVENT
 UID:180257@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261209T140000
 DTEND;TZID=Asia/Seoul:20261209T150000
 SUMMARY:AI와 젠더 4강 : AI 인프라의 생태정치: 에너지 불평
@@ -1216,7 +974,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180257
 END:VEVENT
 BEGIN:VEVENT
 UID:180287@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261209T160000
 DTEND;TZID=Asia/Seoul:20261209T180000
 SUMMARY:불교철학 초청강연「불성(佛性)과 초목성불(草木
@@ -1232,7 +990,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180287
 END:VEVENT
 BEGIN:VEVENT
 UID:180179@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:서울대학교 김구포럼 초청강연: 문정인 교수 〈난
@@ -1245,7 +1003,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180179
 END:VEVENT
 BEGIN:VEVENT
 UID:180290@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261210T140000
 DTEND;TZID=Asia/Seoul:20261210T150000
 SUMMARY:2026학년도「서울대학교 학술연구교육상(교육부문)
@@ -1259,7 +1017,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180290
 END:VEVENT
 BEGIN:VEVENT
 UID:179135@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261211T130000
 DTEND;TZID=Asia/Seoul:20261211T150000
 SUMMARY:한국학습과학회 SIG 1 〈AI와 인간 학습〉 공개 세미
@@ -1274,7 +1032,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179135
 END:VEVENT
 BEGIN:VEVENT
 UID:179162@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261211T140000
 DTEND;TZID=Asia/Seoul:20261211T170000
 SUMMARY:〈페미니스틱 평화: 알고리즘\, 지뢰\, 메가특구〉
@@ -1285,7 +1043,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179162
 END:VEVENT
 BEGIN:VEVENT
 UID:180194@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261211T123000
 DTEND;TZID=Asia/Seoul:20261211T133000
 SUMMARY:서울대학교 김구포럼 특별세미나 “A Feminist Anthropo
@@ -1298,7 +1056,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180194
 END:VEVENT
 BEGIN:VEVENT
 UID:180230@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261211T160000
 DTEND;TZID=Asia/Seoul:20261211T180000
 SUMMARY:미래팀 콜로키움 “Love’s Labor\, or The Love Affair with 
@@ -1311,7 +1069,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180230
 END:VEVENT
 BEGIN:VEVENT
 UID:180296@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261211T160000
 DTEND;TZID=Asia/Seoul:20261211T172000
 SUMMARY:가족이라는 사치: 저자와 M세대·Z세대의 대담 (12/11
@@ -1325,7 +1083,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180296
 END:VEVENT
 BEGIN:VEVENT
 UID:180167@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261213T123000
 DTEND;TZID=Asia/Seoul:20261213T180000
 SUMMARY:[MD Winners]2026 HMS(Healthcare Management Symposium) 개최 🚀
@@ -1337,7 +1095,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180167
 END:VEVENT
 BEGIN:VEVENT
 UID:180191@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261214T120000
 DTEND;TZID=Asia/Seoul:20261214T130000
 SUMMARY:2026 학술연구교육상(교육부문) 수상자 진미정 교수
@@ -1350,8 +1108,21 @@ DESCRIPTION:2026학년도 서울대학교 학술연구교육상(교육부
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180191
 END:VEVENT
 BEGIN:VEVENT
+UID:180440@snu-events
+DTSTAMP:20261203T041341Z
+DTSTART;TZID=Asia/Seoul:20261215T140000
+DTEND;TZID=Asia/Seoul:20261215T150000
+SUMMARY:서울저널 펠로 컬로퀴엄: 김정현 | SJKS Fellow Colloquiu
+ m: Claudia Junghyun Kim
+LOCATION:서울대학교 규장각한국학연구원(103동) 444호
+DESCRIPTION:서울저널 펠로 컬로퀴엄: 김정현 | SJKS Fellow Collo
+ quium: Claudia Junghyun Kim\n원문: https://www.snu.ac.kr/snunow/events?m
+ d=v&bbsidx=180440
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180440
+END:VEVENT
+BEGIN:VEVENT
 UID:180155@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T160000
 SUMMARY:[전공설계지원센터] '제3회 Academic Advising Forum 〈AI 
@@ -1366,8 +1137,23 @@ DESCRIPTION:서울대학교 전공설계지원센터에서 '제3회 Academi
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180155
 END:VEVENT
 BEGIN:VEVENT
+UID:180443@snu-events
+DTSTAMP:20261203T041341Z
+DTSTART;TZID=Asia/Seoul:20261216T153000
+DTEND;TZID=Asia/Seoul:20261216T171500
+SUMMARY:[서울대학교 인구정책연구센터]한국과 러시아에서
+ 는 누가 부모가 되는가? (12월 16일 온라인 세미나)
+LOCATION:온라인(ZOOM)
+DESCRIPTION:서울대학교 인구정책연구센터(센터장: 조영태
+ 교수)는 러시아 HSE 대학교 사회정책연구소와 함께 동북
+ 아시아의 가족과 출산정책을 살펴보는 국제 학술세미나
+  시리즈를 진행하고 있습니다.\n원문: https://www.snu.ac.kr/sn
+ unow/events?md=v&bbsidx=180443
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180443
+END:VEVENT
+BEGIN:VEVENT
 UID:180212@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261217T140000
 DTEND;TZID=Asia/Seoul:20261217T180000
 SUMMARY:2026년 제2회 규장각한국학워크숍 학술회의 〈19세
@@ -1380,8 +1166,21 @@ DESCRIPTION:다가오는 제2회 학술회의 개최 소식을 전해 드
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180212
 END:VEVENT
 BEGIN:VEVENT
+UID:180470@snu-events
+DTSTAMP:20261203T041341Z
+DTSTART;TZID=Asia/Seoul:20261217T093000
+DTEND;TZID=Asia/Seoul:20261217T123000
+SUMMARY:교육연구소 2026 겨울방학 특강 「AI 시대의 Vibe Codin
+ g」 (12/17 목)
+LOCATION:서울대학교 사범대학 10동 105호
+DESCRIPTION:2026년 서울대학교 교육연구소 겨울방학 특강을 
+ 아래와 같이 개최하오니 많은 관심과 참여 부탁드립니
+ 다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180470
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180470
+END:VEVENT
+BEGIN:VEVENT
 UID:180263@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261218T100000
 DTEND;TZID=Asia/Seoul:20261218T123000
 SUMMARY:2026 대학원생 주도 글로벌 심포지엄 안내 - Future Soc
@@ -1395,7 +1194,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180263
 END:VEVENT
 BEGIN:VEVENT
 UID:180302@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;TZID=Asia/Seoul:20261218T113000
 DTEND;TZID=Asia/Seoul:20261218T130000
 SUMMARY:SNU Commons 특임석좌교수 강연 시리즈 (제2회 : 농업
@@ -1407,8 +1206,22 @@ DESCRIPTION:서울대학교 교무처에서 SNU Commons 특임석좌교수
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180302
 END:VEVENT
 BEGIN:VEVENT
+UID:180476@snu-events
+DTSTAMP:20261203T041341Z
+DTSTART;TZID=Asia/Seoul:20261218T130000
+DTEND;TZID=Asia/Seoul:20261218T180000
+SUMMARY:[서울대민속학연구센터]〈AI 시대의 민속문화〉 학
+ 술대회 개최 안내
+LOCATION:서울대학교 신양관 국제회의실(4동 302호)
+DESCRIPTION:서울대 민속학연구센터에서는 오는 12월 18일(금
+ ) 〈 AI 시대의 민속문화 〉를 주제로 제4회 학술대회를 
+ 개최하게 된다는 소식 전하고자 인사드립니다.\n원문: ht
+ tps://www.snu.ac.kr/snunow/events?md=v&bbsidx=180476
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180476
+END:VEVENT
+BEGIN:VEVENT
 UID:180281@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:[글로벌사회공헌단]사회공헌아카데미: 세상을 바
@@ -1421,7 +1234,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180281
 END:VEVENT
 BEGIN:VEVENT
 UID:178940@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
 SUMMARY:「제2회 f(x) Academy: MNM 기반 반도체 산업 인사이트
@@ -1435,22 +1248,8 @@ DESCRIPTION:차세대반도체 혁신융합대학사업단에서는 반도
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178940
 END:VEVENT
 BEGIN:VEVENT
-UID:178019@snu-events
-DTSTAMP:20261201T210003Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270109
-SUMMARY:2027 서울대학교 대학원생 주도 국제 심포지엄 “Int
- ergenerational Learning in East Asia” 안내
-LOCATION:서울대학교 중앙도서관(62동)
-DESCRIPTION:서울대학교 대학원 교육학과 평생교육전공은 
- 연구처의 지원을 받아\, 대학원생들이 기획·운영하는 
- 국제 심포지엄 NEXTEAFAE 2027 「Intergenerational Learning in East A
- sia: Reth\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178019
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178019
-END:VEVENT
-BEGIN:VEVENT
 UID:180209@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:2027 서울대학교 대학원생 주도 국제 심포지엄 “Int
@@ -1464,7 +1263,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180209
 END:VEVENT
 BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261201T210003Z
+DTSTAMP:20261203T041341Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집
