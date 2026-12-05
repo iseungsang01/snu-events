@@ -14,20 +14,33 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:179900@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;TZID=Asia/Seoul:20261126T140000
-DTEND;TZID=Asia/Seoul:20261126T170000
-SUMMARY:SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26\, Thu\, 14:00–17:00
- )
-LOCATION:국제처 1층 라운지(152동\, CJ International Center)
-DESCRIPTION:SNU OGA_HAPPY HOUR: 2026 FALL FIESTA (Nov. 26\, Thu\, 14:00–1
- 7:00)\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179900
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179900
+UID:176255@snu-events
+DTSTAMP:20261205T070942Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261130
+SUMMARY:「하루 400g\, 과일·채소 먹기 60일 챌린지(2기)」 참
+ 여자 모집
+LOCATION:
+DESCRIPTION:「하루 400g\, 과일·채소 먹기 60일 챌린지」 참
+ 여자 모집\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176
+ 255
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176255
+END:VEVENT
+BEGIN:VEVENT
+UID:177662@snu-events
+DTSTAMP:20261205T070942Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261210
+SUMMARY:[보건진료소]2026년 겨울 금연클리닉 참여자 모집
+LOCATION:
+DESCRIPTION:[보건진료소]2026년 겨울 금연클리닉 참여자 모
+ 집 "오늘도 금연!"\n원문: https://www.snu.ac.kr/snunow/events?md=v&
+ bbsidx=177662
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177662
 END:VEVENT
 BEGIN:VEVENT
 UID:180239@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:SNU OGA_HAPPY HOUR This Wednesday (Dec. 2) – Fuel Up for Finals!
@@ -39,7 +52,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180239
 END:VEVENT
 BEGIN:VEVENT
 UID:180167@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261213T123000
 DTEND;TZID=Asia/Seoul:20261213T180000
 SUMMARY:[MD Winners]2026 HMS(Healthcare Management Symposium) 개최 🚀

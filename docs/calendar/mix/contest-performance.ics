@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:178820@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261130
 SUMMARY:SNU Commons 융합 미디어 작품 공모전 참가 안내
@@ -28,21 +28,8 @@ DESCRIPTION:중앙도서관은 SNU Commons의 비전에 따라 학생들이
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178820
 END:VEVENT
 BEGIN:VEVENT
-UID:178934@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261127
-SUMMARY:SNU E&I X SNAAC 더 비기닝 아이디어톤 모집
-LOCATION:몬드리안 서울 이태원 호텔 (서울 용산구 장문로 2
- 3)
-DESCRIPTION:서울대학교 창업지원단과 SNAAC가 공동으로 AZIT X
-  아이디어톤을 진행합니다!\n원문: https://www.snu.ac.kr/snunow
- /events?md=v&bbsidx=178934
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178934
-END:VEVENT
-BEGIN:VEVENT
 UID:178559@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261130
 SUMMARY:퍼포먼스\, 무용\, 연극을 아우르는 국제 예술축제\
@@ -55,35 +42,20 @@ DESCRIPTION:저마다의 논리에 따라 형태를 바꾸고\, 길을 우
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
 END:VEVENT
 BEGIN:VEVENT
-UID:178859@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261128
-SUMMARY:서울대 구성원을 위한_즉흥공감극장_알고리즘과 
- 선택
-LOCATION:서울대학교 인문소극장
-DESCRIPTION:즉흥공감극장 〈알고리즘과 선택 〉은 관객의 
- 이야기를 바탕으로 그 순간을 연극으로 펼쳐보는 참여
- 형 예술 프로그램입니다.\n원문: https://www.snu.ac.kr/snunow/ev
- ents?md=v&bbsidx=178859
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178859
-END:VEVENT
-BEGIN:VEVENT
-UID:179915@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:예술의 전당 「드보르작의 신세계로부터」 를 중
- 앙도서관에서 만나보세요
-LOCATION:SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스
-DESCRIPTION:예술의 전당 「드보르작의 신세계로부터」 를 
- 중앙도서관에서 만나보세요\n원문: https://www.snu.ac.kr/snuno
- w/events?md=v&bbsidx=179915
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179915
+UID:180497@snu-events
+DTSTAMP:20261205T070942Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261225
+SUMMARY:2027 공익·인권 모의재판 경연대회 개최 안내
+LOCATION:서울대학교 법학전문대학원
+DESCRIPTION:2027 공익·인권 모의재판 경연대회를 개최하오
+ 니 많은 참여 바랍니다.\n원문: https://www.snu.ac.kr/snunow/even
+ ts?md=v&bbsidx=180497
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180497
 END:VEVENT
 BEGIN:VEVENT
 UID:180278@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:SNU 연구실 안전 동영상 공모전
@@ -96,7 +68,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180278
 END:VEVENT
 BEGIN:VEVENT
 UID:180098@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261202T140000
 DTEND;TZID=Asia/Seoul:20261202T150000
 SUMMARY:AI Agent Grand Battle 2026 – AI 에이전트들의 지능 대결
@@ -107,7 +79,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180098
 END:VEVENT
 BEGIN:VEVENT
 UID:180305@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261203T110000
 DTEND;TZID=Asia/Seoul:20261203T120000
 SUMMARY:〈창의적 사고와 표현: 음악과 철학〉 기말 공개 
@@ -121,7 +93,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180305
 END:VEVENT
 BEGIN:VEVENT
 UID:180269@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261207T103000
 DTEND;TZID=Asia/Seoul:20261207T121000
 SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
@@ -134,7 +106,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
 END:VEVENT
 BEGIN:VEVENT
 UID:180188@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
@@ -148,7 +120,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
 END:VEVENT
 BEGIN:VEVENT
 UID:180476@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261218T130000
 DTEND;TZID=Asia/Seoul:20261218T180000
 SUMMARY:[서울대민속학연구센터]〈AI 시대의 민속문화〉 학
@@ -162,7 +134,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180476
 END:VEVENT
 BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 

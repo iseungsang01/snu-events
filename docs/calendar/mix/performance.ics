@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:178559@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261130
 SUMMARY:퍼포먼스\, 무용\, 연극을 아우르는 국제 예술축제\
@@ -28,35 +28,8 @@ DESCRIPTION:저마다의 논리에 따라 형태를 바꾸고\, 길을 우
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
 END:VEVENT
 BEGIN:VEVENT
-UID:178859@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261128
-SUMMARY:서울대 구성원을 위한_즉흥공감극장_알고리즘과 
- 선택
-LOCATION:서울대학교 인문소극장
-DESCRIPTION:즉흥공감극장 〈알고리즘과 선택 〉은 관객의 
- 이야기를 바탕으로 그 순간을 연극으로 펼쳐보는 참여
- 형 예술 프로그램입니다.\n원문: https://www.snu.ac.kr/snunow/ev
- ents?md=v&bbsidx=178859
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178859
-END:VEVENT
-BEGIN:VEVENT
-UID:179915@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:예술의 전당 「드보르작의 신세계로부터」 를 중
- 앙도서관에서 만나보세요
-LOCATION:SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스
-DESCRIPTION:예술의 전당 「드보르작의 신세계로부터」 를 
- 중앙도서관에서 만나보세요\n원문: https://www.snu.ac.kr/snuno
- w/events?md=v&bbsidx=179915
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179915
-END:VEVENT
-BEGIN:VEVENT
 UID:180305@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261203T110000
 DTEND;TZID=Asia/Seoul:20261203T120000
 SUMMARY:〈창의적 사고와 표현: 음악과 철학〉 기말 공개 
@@ -70,7 +43,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180305
 END:VEVENT
 BEGIN:VEVENT
 UID:180269@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261207T103000
 DTEND;TZID=Asia/Seoul:20261207T121000
 SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
@@ -83,7 +56,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
 END:VEVENT
 BEGIN:VEVENT
 UID:180188@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
@@ -97,7 +70,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
 END:VEVENT
 BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 

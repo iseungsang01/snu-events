@@ -14,8 +14,48 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:176327@snu-events
+DTSTAMP:20261205T070942Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20270901
+SUMMARY:Nature Masterclasses SNU 프로그램 네이처가 만든 연구 
+ 역량 강화 강좌 안내
+LOCATION:온라인(Nature Masterclasses On-demand)
+DESCRIPTION:Nature Masterclasses SNU 프로그램 네이처가 만든 연
+ 구 역량 강화 강좌 안내\n원문: https://www.snu.ac.kr/snunow/even
+ ts?md=v&bbsidx=176327
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176327
+END:VEVENT
+BEGIN:VEVENT
+UID:176045@snu-events
+DTSTAMP:20261205T070942Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20270127
+SUMMARY:[서울대학교]바이오최고경영자과정(Bio-CEO) 제32기 
+ 모집 안내
+LOCATION:서울대학교 호암교수회관
+DESCRIPTION:서울대학교 생명공학공동연구원은 바이오 산업
+ 의 미래를 함께 이끌어갈 리더를 대상으로 「서울대학
+ 교 바이오최고경영자과정(Bio-CEO) 제32기」를 개설합니다
+ .\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
+END:VEVENT
+BEGIN:VEVENT
+UID:176861@snu-events
+DTSTAMP:20261205T070942Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261212
+SUMMARY:〈중앙도서관〉 개교 80주년 기념 총동창회와 함께
+ 하는 중앙도서관 특별전 「세대를 잇는 서가」 전시
+LOCATION:62동(중앙도서관 본관) 4층 로비 내 전시 공간
+DESCRIPTION:개교 80주년 기념 총동창회와 함께하는 중앙도
+ 서관 특별전 「세대를 잇는 서가」 전시\n원문: https://www
+ .snu.ac.kr/snunow/events?md=v&bbsidx=176861
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176861
+END:VEVENT
+BEGIN:VEVENT
 UID:179009@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270201
 SUMMARY:해외 인턴십 및 취업 지원 프로그램 참여자 모집
@@ -28,7 +68,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179009
 END:VEVENT
 BEGIN:VEVENT
 UID:178559@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261130
 SUMMARY:퍼포먼스\, 무용\, 연극을 아우르는 국제 예술축제\
@@ -41,21 +81,8 @@ DESCRIPTION:저마다의 논리에 따라 형태를 바꾸고\, 길을 우
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
 END:VEVENT
 BEGIN:VEVENT
-UID:179234@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261128
-SUMMARY:[중앙도서관]제30회 중앙도서관 작은 전시회 「2026 
- 서울대학교 서예회 신인전」 개최
-LOCATION:중앙도서관 관정관 1층 관정 갤러리
-DESCRIPTION:우리 도서관은 서울대학교 서예회와 함께 「2026
-  서울대학교 서예회 신인전」을 개최합니다.\n원문: https
- ://www.snu.ac.kr/snunow/events?md=v&bbsidx=179234
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179234
-END:VEVENT
-BEGIN:VEVENT
 UID:179990@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261205
 SUMMARY:2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내
@@ -66,7 +93,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179990
 END:VEVENT
 BEGIN:VEVENT
 UID:179615@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261201
 SUMMARY:2027학년도 LnL 멘토(학부 재학생) 모집 공고
@@ -77,7 +104,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179615
 END:VEVENT
 BEGIN:VEVENT
 UID:180197@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026 동계 아랍어 캠프 참가자 모집
@@ -89,7 +116,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
 END:VEVENT
 BEGIN:VEVENT
 UID:180218@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261221
 SUMMARY:서울대학교 데이터사이언스대학원 2027년도 겨울방
@@ -101,35 +128,8 @@ DESCRIPTION:서울대학교 데이터사이언스대학원(GSDS)에서 2027
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180218
 END:VEVENT
 BEGIN:VEVENT
-UID:178859@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261128
-SUMMARY:서울대 구성원을 위한_즉흥공감극장_알고리즘과 
- 선택
-LOCATION:서울대학교 인문소극장
-DESCRIPTION:즉흥공감극장 〈알고리즘과 선택 〉은 관객의 
- 이야기를 바탕으로 그 순간을 연극으로 펼쳐보는 참여
- 형 예술 프로그램입니다.\n원문: https://www.snu.ac.kr/snunow/ev
- ents?md=v&bbsidx=178859
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178859
-END:VEVENT
-BEGIN:VEVENT
-UID:179915@snu-events
-DTSTAMP:20261203T041341Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:예술의 전당 「드보르작의 신세계로부터」 를 중
- 앙도서관에서 만나보세요
-LOCATION:SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스
-DESCRIPTION:예술의 전당 「드보르작의 신세계로부터」 를 
- 중앙도서관에서 만나보세요\n원문: https://www.snu.ac.kr/snuno
- w/events?md=v&bbsidx=179915
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179915
-END:VEVENT
-BEGIN:VEVENT
 UID:180473@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261221
 SUMMARY:[창업지원단]2026 하반기 VC 단기체험 캠프 참가자 
@@ -142,7 +142,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180473
 END:VEVENT
 BEGIN:VEVENT
 UID:180245@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261202T190000
 DTEND;TZID=Asia/Seoul:20261202T203000
 SUMMARY:⛰️우리 학교에 들개가 산다 - 신고 대신 대안을 
@@ -157,7 +157,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180245
 END:VEVENT
 BEGIN:VEVENT
 UID:179897@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:베리타스 실천: 눈과 마음 2026 《나란히 다르게》
@@ -168,7 +168,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179897
 END:VEVENT
 BEGIN:VEVENT
 UID:180305@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261203T110000
 DTEND;TZID=Asia/Seoul:20261203T120000
 SUMMARY:〈창의적 사고와 표현: 음악과 철학〉 기말 공개 
@@ -182,7 +182,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180305
 END:VEVENT
 BEGIN:VEVENT
 UID:180479@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026학년도 학부생 기초과학 첨단실험기자제체험 
@@ -198,7 +198,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
 END:VEVENT
 BEGIN:VEVENT
 UID:180224@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261220
 SUMMARY:제31회 중앙도서관 작은 전시회 「ALTER AIM」 개최
@@ -211,7 +211,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180224
 END:VEVENT
 BEGIN:VEVENT
 UID:180269@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261207T103000
 DTEND;TZID=Asia/Seoul:20261207T121000
 SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
@@ -224,7 +224,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
 END:VEVENT
 BEGIN:VEVENT
 UID:180188@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
@@ -237,8 +237,19 @@ DESCRIPTION:서울대학교 음악대학 역사주의 연주실제(HIP) 클
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
 END:VEVENT
 BEGIN:VEVENT
+UID:180512@snu-events
+DTSTAMP:20261205T070942Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:HD현대 런치설명회 및 채용상담 안내(12/10)
+LOCATION:
+DESCRIPTION:2027 HD현대 채용 런치설명회 및 채용상담회\n원
+ 문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180512
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180512
+END:VEVENT
+BEGIN:VEVENT
 UID:180293@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;TZID=Asia/Seoul:20261215T183000
 DTEND;TZID=Asia/Seoul:20261215T193000
 SUMMARY:[서양화과]2026 머터리얼 라이브러리 쇼케이스: Field
@@ -251,7 +262,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180293
 END:VEVENT
 BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
@@ -264,7 +275,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
 END:VEVENT
 BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261203T041341Z
+DTSTAMP:20261205T070942Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집
