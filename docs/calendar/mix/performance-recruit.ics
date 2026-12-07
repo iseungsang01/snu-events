@@ -14,35 +14,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:176327@snu-events
-DTSTAMP:20261206T113524Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20270901
-SUMMARY:Nature Masterclasses SNU 프로그램 네이처가 만든 연구 
- 역량 강화 강좌 안내
-LOCATION:온라인(Nature Masterclasses On-demand)
-DESCRIPTION:Nature Masterclasses SNU 프로그램 네이처가 만든 연
- 구 역량 강화 강좌 안내\n원문: https://www.snu.ac.kr/snunow/even
- ts?md=v&bbsidx=176327
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176327
-END:VEVENT
-BEGIN:VEVENT
-UID:176045@snu-events
-DTSTAMP:20261206T113524Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20270127
-SUMMARY:[서울대학교]바이오최고경영자과정(Bio-CEO) 제32기 
- 모집 안내
-LOCATION:서울대학교 호암교수회관
-DESCRIPTION:서울대학교 생명공학공동연구원은 바이오 산업
- 의 미래를 함께 이끌어갈 리더를 대상으로 「서울대학
- 교 바이오최고경영자과정(Bio-CEO) 제32기」를 개설합니다
- .\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176045
-END:VEVENT
-BEGIN:VEVENT
 UID:179009@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270201
 SUMMARY:해외 인턴십 및 취업 지원 프로그램 참여자 모집
@@ -54,22 +27,8 @@ DESCRIPTION:서울대학교 학생들의 글로벌 진출을 지원하기
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179009
 END:VEVENT
 BEGIN:VEVENT
-UID:178559@snu-events
-DTSTAMP:20261206T113524Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261130
-SUMMARY:퍼포먼스\, 무용\, 연극을 아우르는 국제 예술축제\
- , 옵/신 페스티벌
-LOCATION:파워플랜트
-DESCRIPTION:저마다의 논리에 따라 형태를 바꾸고\, 길을 우
- 회하며\, 때로는 안개 속으로 사라지는 작품들과 함께 
- 시간을 보내는 자리에 여러분을 초대합니다.\n원문: https
- ://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
-END:VEVENT
-BEGIN:VEVENT
 UID:179990@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261205
 SUMMARY:2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내
@@ -80,7 +39,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179990
 END:VEVENT
 BEGIN:VEVENT
 UID:179615@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261201
 SUMMARY:2027학년도 LnL 멘토(학부 재학생) 모집 공고
@@ -91,7 +50,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179615
 END:VEVENT
 BEGIN:VEVENT
 UID:180197@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026 동계 아랍어 캠프 참가자 모집
@@ -103,7 +62,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
 END:VEVENT
 BEGIN:VEVENT
 UID:180218@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261221
 SUMMARY:서울대학교 데이터사이언스대학원 2027년도 겨울방
@@ -116,7 +75,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180218
 END:VEVENT
 BEGIN:VEVENT
 UID:180473@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261221
 SUMMARY:[창업지원단]2026 하반기 VC 단기체험 캠프 참가자 
@@ -129,7 +88,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180473
 END:VEVENT
 BEGIN:VEVENT
 UID:180305@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261203T110000
 DTEND;TZID=Asia/Seoul:20261203T120000
 SUMMARY:〈창의적 사고와 표현: 음악과 철학〉 기말 공개 
@@ -143,7 +102,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180305
 END:VEVENT
 BEGIN:VEVENT
 UID:180479@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026학년도 학부생 기초과학 첨단실험기자제체험 
@@ -159,7 +118,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
 END:VEVENT
 BEGIN:VEVENT
 UID:180269@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261207T103000
 DTEND;TZID=Asia/Seoul:20261207T121000
 SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
@@ -172,7 +131,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
 END:VEVENT
 BEGIN:VEVENT
 UID:180188@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
@@ -186,7 +145,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
 END:VEVENT
 BEGIN:VEVENT
 UID:180512@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:HD현대 런치설명회 및 채용상담 안내(12/10)
@@ -197,7 +156,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180512
 END:VEVENT
 BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
@@ -210,7 +169,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
 END:VEVENT
 BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집

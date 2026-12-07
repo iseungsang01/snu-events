@@ -14,47 +14,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:176255@snu-events
-DTSTAMP:20261206T113524Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261130
-SUMMARY:「하루 400g\, 과일·채소 먹기 60일 챌린지(2기)」 참
- 여자 모집
-LOCATION:
-DESCRIPTION:「하루 400g\, 과일·채소 먹기 60일 챌린지」 참
- 여자 모집\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176
- 255
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=176255
-END:VEVENT
-BEGIN:VEVENT
-UID:177662@snu-events
-DTSTAMP:20261206T113524Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261210
-SUMMARY:[보건진료소]2026년 겨울 금연클리닉 참여자 모집
-LOCATION:
-DESCRIPTION:[보건진료소]2026년 겨울 금연클리닉 참여자 모
- 집 "오늘도 금연!"\n원문: https://www.snu.ac.kr/snunow/events?md=v&
- bbsidx=177662
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=177662
-END:VEVENT
-BEGIN:VEVENT
-UID:178559@snu-events
-DTSTAMP:20261206T113524Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261130
-SUMMARY:퍼포먼스\, 무용\, 연극을 아우르는 국제 예술축제\
- , 옵/신 페스티벌
-LOCATION:파워플랜트
-DESCRIPTION:저마다의 논리에 따라 형태를 바꾸고\, 길을 우
- 회하며\, 때로는 안개 속으로 사라지는 작품들과 함께 
- 시간을 보내는 자리에 여러분을 초대합니다.\n원문: https
- ://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=178559
-END:VEVENT
-BEGIN:VEVENT
 UID:180239@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:SNU OGA_HAPPY HOUR This Wednesday (Dec. 2) – Fuel Up for Finals!
@@ -66,7 +27,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180239
 END:VEVENT
 BEGIN:VEVENT
 UID:180305@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261203T110000
 DTEND;TZID=Asia/Seoul:20261203T120000
 SUMMARY:〈창의적 사고와 표현: 음악과 철학〉 기말 공개 
@@ -80,7 +41,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180305
 END:VEVENT
 BEGIN:VEVENT
 UID:180269@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261207T103000
 DTEND;TZID=Asia/Seoul:20261207T121000
 SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
@@ -93,7 +54,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
 END:VEVENT
 BEGIN:VEVENT
 UID:180188@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
@@ -107,7 +68,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
 END:VEVENT
 BEGIN:VEVENT
 UID:180167@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;TZID=Asia/Seoul:20261213T123000
 DTEND;TZID=Asia/Seoul:20261213T180000
 SUMMARY:[MD Winners]2026 HMS(Healthcare Management Symposium) 개최 🚀
@@ -119,7 +80,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180167
 END:VEVENT
 BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261206T113524Z
+DTSTAMP:20261207T005300Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
