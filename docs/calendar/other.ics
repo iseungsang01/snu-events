@@ -14,20 +14,35 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:180239@snu-events
-DTSTAMP:20261207T005300Z
-DTSTART;TZID=Asia/Seoul:20261202T160000
-DTEND;TZID=Asia/Seoul:20261202T170000
-SUMMARY:SNU OGA_HAPPY HOUR This Wednesday (Dec. 2) – Fuel Up for Finals!
+UID:180593@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261217
+SUMMARY:대학생활문화원 이웃사랑 12월 1차 특별단기봉사활
+ 동 및 나눔교육 참여자 모집
+LOCATION:서울시청 3층 대회의실
+DESCRIPTION:12월 1차 특별단기봉사활동 및 나눔교육 참여자
+ 를 아래와 같이 모집하고 있사오니 많은 관심과 신청 바
+ 랍니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
+END:VEVENT
+BEGIN:VEVENT
+UID:180686@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;TZID=Asia/Seoul:20261210T160000
+DTEND;TZID=Asia/Seoul:20261210T170000
+SUMMARY:SNU OGA_HAPPY HOUR (2026-12-10\, Thu\, 16:00~17:00) Invitation (202
+ 6 Fall)
 LOCATION:국제처 1층 라운지(152동\, CJ International Center)
-DESCRIPTION:이번 주 OGA HAPPY HOUR는 목요일이 아닌 12월 2일 수
- 요일에 진행됩니다.\n원문: https://www.snu.ac.kr/snunow/events?md
- =v&bbsidx=180239
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180239
+DESCRIPTION:서울대학교 국제처(OGA)는 매주 목요일 오후 4시
+ 부터 5시까지 학생들이 자유롭게 만나고 교류하며 잠시 
+ 쉬어갈 수 있는 HAPPY HOUR를 운영합니다.\n원문: https://www.s
+ nu.ac.kr/snunow/events?md=v&bbsidx=180686
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180686
 END:VEVENT
 BEGIN:VEVENT
 UID:180167@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;TZID=Asia/Seoul:20261213T123000
 DTEND;TZID=Asia/Seoul:20261213T180000
 SUMMARY:[MD Winners]2026 HMS(Healthcare Management Symposium) 개최 🚀
@@ -36,5 +51,18 @@ DESCRIPTION:[서울대학교 의과대학 창업동아리 MD Winners가 주
  최하는 2026 HMS(Healthcare Management Symposium)가 개최됩니다! 
  🚀\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180167
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180167
+END:VEVENT
+BEGIN:VEVENT
+UID:180767@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;TZID=Asia/Seoul:20261222T130000
+DTEND;TZID=Asia/Seoul:20261222T144000
+SUMMARY:씨네큐브와 함께하는 중앙도서관 예술영화 상영회
+  신청 안내
+LOCATION:SNU Commons 중앙도서관 뉴박스
+DESCRIPTION:씨네큐브와 함께하는 중앙도서관 예술영화 상
+ 영회 신청 안내\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
+ idx=180767
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180767
 END:VEVENT
 END:VCALENDAR

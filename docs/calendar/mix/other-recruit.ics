@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:179009@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270201
 SUMMARY:해외 인턴십 및 취업 지원 프로그램 참여자 모집
@@ -28,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179009
 END:VEVENT
 BEGIN:VEVENT
 UID:179990@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261205
 SUMMARY:2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내
@@ -38,19 +38,8 @@ DESCRIPTION:2027학년도 SNU 새내기 러닝캠프 멘토 모집 안내\n
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179990
 END:VEVENT
 BEGIN:VEVENT
-UID:179615@snu-events
-DTSTAMP:20261207T005300Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261201
-SUMMARY:2027학년도 LnL 멘토(학부 재학생) 모집 공고
-LOCATION:
-DESCRIPTION:2027학년도 LnL 멘토(학부 재학생) 모집 공고\n원
- 문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179615
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179615
-END:VEVENT
-BEGIN:VEVENT
 UID:180197@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026 동계 아랍어 캠프 참가자 모집
@@ -62,7 +51,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
 END:VEVENT
 BEGIN:VEVENT
 UID:180218@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261221
 SUMMARY:서울대학교 데이터사이언스대학원 2027년도 겨울방
@@ -75,7 +64,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180218
 END:VEVENT
 BEGIN:VEVENT
 UID:180473@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261221
 SUMMARY:[창업지원단]2026 하반기 VC 단기체험 캠프 참가자 
@@ -87,20 +76,8 @@ DESCRIPTION:스타트업 투자분석 과정을 체험할 수 있는 「202
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180473
 END:VEVENT
 BEGIN:VEVENT
-UID:180239@snu-events
-DTSTAMP:20261207T005300Z
-DTSTART;TZID=Asia/Seoul:20261202T160000
-DTEND;TZID=Asia/Seoul:20261202T170000
-SUMMARY:SNU OGA_HAPPY HOUR This Wednesday (Dec. 2) – Fuel Up for Finals!
-LOCATION:국제처 1층 라운지(152동\, CJ International Center)
-DESCRIPTION:이번 주 OGA HAPPY HOUR는 목요일이 아닌 12월 2일 수
- 요일에 진행됩니다.\n원문: https://www.snu.ac.kr/snunow/events?md
- =v&bbsidx=180239
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180239
-END:VEVENT
-BEGIN:VEVENT
 UID:180479@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026학년도 학부생 기초과학 첨단실험기자제체험 
@@ -115,8 +92,32 @@ DESCRIPTION:서울대학교 학부대학에서는 학생자율교육프로
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
 END:VEVENT
 BEGIN:VEVENT
+UID:180593@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261217
+SUMMARY:대학생활문화원 이웃사랑 12월 1차 특별단기봉사활
+ 동 및 나눔교육 참여자 모집
+LOCATION:서울시청 3층 대회의실
+DESCRIPTION:12월 1차 특별단기봉사활동 및 나눔교육 참여자
+ 를 아래와 같이 모집하고 있사오니 많은 관심과 신청 바
+ 랍니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
+END:VEVENT
+BEGIN:VEVENT
+UID:180641@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;TZID=Asia/Seoul:20261208T110000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:삼성전기 채용상담(12/8) 안내
+LOCATION:서울대학교 공대 301동 1층 로비
+DESCRIPTION:삼성전기 채용상담(12/8) 안내\n원문: https://www.snu
+ .ac.kr/snunow/events?md=v&bbsidx=180641
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180641
+END:VEVENT
+BEGIN:VEVENT
 UID:180512@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:HD현대 런치설명회 및 채용상담 안내(12/10)
@@ -126,8 +127,22 @@ DESCRIPTION:2027 HD현대 채용 런치설명회 및 채용상담회\n원
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180512
 END:VEVENT
 BEGIN:VEVENT
+UID:180686@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;TZID=Asia/Seoul:20261210T160000
+DTEND;TZID=Asia/Seoul:20261210T170000
+SUMMARY:SNU OGA_HAPPY HOUR (2026-12-10\, Thu\, 16:00~17:00) Invitation (202
+ 6 Fall)
+LOCATION:국제처 1층 라운지(152동\, CJ International Center)
+DESCRIPTION:서울대학교 국제처(OGA)는 매주 목요일 오후 4시
+ 부터 5시까지 학생들이 자유롭게 만나고 교류하며 잠시 
+ 쉬어갈 수 있는 HAPPY HOUR를 운영합니다.\n원문: https://www.s
+ nu.ac.kr/snunow/events?md=v&bbsidx=180686
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180686
+END:VEVENT
+BEGIN:VEVENT
 UID:180167@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;TZID=Asia/Seoul:20261213T123000
 DTEND;TZID=Asia/Seoul:20261213T180000
 SUMMARY:[MD Winners]2026 HMS(Healthcare Management Symposium) 개최 🚀
@@ -138,8 +153,34 @@ DESCRIPTION:[서울대학교 의과대학 창업동아리 MD Winners가 주
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180167
 END:VEVENT
 BEGIN:VEVENT
+UID:180650@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270111
+SUMMARY:서울대학교 교직이수자들을 위한 행복 증진 프로
+ 그램(3차/12월 진행) 참여자 모집
+LOCATION:
+DESCRIPTION:서울대학교 교직이수자들을 위한 행복 증진 프
+ 로그램(3차/12월 진행) 참여자 모집\n원문: https://www.snu.ac.
+ kr/snunow/events?md=v&bbsidx=180650
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180650
+END:VEVENT
+BEGIN:VEVENT
+UID:180767@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;TZID=Asia/Seoul:20261222T130000
+DTEND;TZID=Asia/Seoul:20261222T144000
+SUMMARY:씨네큐브와 함께하는 중앙도서관 예술영화 상영회
+  신청 안내
+LOCATION:SNU Commons 중앙도서관 뉴박스
+DESCRIPTION:씨네큐브와 함께하는 중앙도서관 예술영화 상
+ 영회 신청 안내\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
+ idx=180767
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180767
+END:VEVENT
+BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집

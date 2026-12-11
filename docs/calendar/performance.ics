@@ -14,22 +14,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:180305@snu-events
-DTSTAMP:20261207T005300Z
-DTSTART;TZID=Asia/Seoul:20261203T110000
-DTEND;TZID=Asia/Seoul:20261203T120000
-SUMMARY:〈창의적 사고와 표현: 음악과 철학〉 기말 공개 
- 발표회에 여러분을 초대합니다! (※ 2026.12.3.(목) 11:00)
-LOCATION:서울대학교 83동 506호
-DESCRIPTION:학부대학 개설 교과목 〈 창의적 사고와 표현: 
- 음악과 철학 〉에서 2026학년도 2학기 기말 공개 발표회
- 를 진행합니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
- idx=180305
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180305
-END:VEVENT
-BEGIN:VEVENT
 UID:180269@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;TZID=Asia/Seoul:20261207T103000
 DTEND;TZID=Asia/Seoul:20261207T121000
 SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
@@ -42,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
 END:VEVENT
 BEGIN:VEVENT
 UID:180188@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
@@ -55,8 +41,21 @@ DESCRIPTION:서울대학교 음악대학 역사주의 연주실제(HIP) 클
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
 END:VEVENT
 BEGIN:VEVENT
+UID:180761@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[2026년 12월 화요음악회 안내]🎤 소프라노 이혜정 
+ 🎼 Soprano Hye Jung Lee
+LOCATION:서울대학교 음악대학 49동 예술관 콘서트홀
+DESCRIPTION:[2026년 12월 화요음악회 안내]🎤 소프라노 이혜
+ 정 🎼 Soprano Hye Jung Lee\n원문: https://www.snu.ac.kr/snunow/events
+ ?md=v&bbsidx=180761
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180761
+END:VEVENT
+BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 

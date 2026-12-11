@@ -14,34 +14,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:180245@snu-events
-DTSTAMP:20261207T005300Z
-DTSTART;TZID=Asia/Seoul:20261202T190000
-DTEND;TZID=Asia/Seoul:20261202T203000
-SUMMARY:⛰️우리 학교에 들개가 산다 - 신고 대신 대안을 
- 🐕
-LOCATION:학내 공간(개별 안내)
-DESCRIPTION:TEAM 들께(들개와 함께)의 프로젝트는 이 질문에
- 서 출발했어요. 관계자들을 만나 인터뷰를 진행하고\, 
- 들개의 행적을 쫓기도 했어요. 그 결과를 공유하고\, 인
- 간과 들개가 공존하기 위한 가이드라인을 제작해 보려 
- 해요.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180245
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180245
-END:VEVENT
-BEGIN:VEVENT
-UID:179897@snu-events
-DTSTAMP:20261207T005300Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261204
-SUMMARY:베리타스 실천: 눈과 마음 2026 《나란히 다르게》
-LOCATION:서울대학교 68동 제1파워플랜트
-DESCRIPTION:베리타스 실천: 눈과 마음 2026 《나란히 다르게
- 》\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179897
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179897
-END:VEVENT
-BEGIN:VEVENT
 UID:180224@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261220
 SUMMARY:제31회 중앙도서관 작은 전시회 「ALTER AIM」 개최
@@ -54,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180224
 END:VEVENT
 BEGIN:VEVENT
 UID:180293@snu-events
-DTSTAMP:20261207T005300Z
+DTSTAMP:20261211T045812Z
 DTSTART;TZID=Asia/Seoul:20261215T183000
 DTEND;TZID=Asia/Seoul:20261215T193000
 SUMMARY:[서양화과]2026 머터리얼 라이브러리 쇼케이스: Field
@@ -64,5 +38,19 @@ DESCRIPTION:2026학년도 2학기 서양화과의 머터리얼 라이브러
  리Material Library 소식 전합니다.\n원문: https://www.snu.ac.kr/sn
  unow/events?md=v&bbsidx=180293
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180293
+END:VEVENT
+BEGIN:VEVENT
+UID:180788@snu-events
+DTSTAMP:20261211T045812Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270327
+SUMMARY:규장각 창립 250주년·서울대학교 개교 80주년 기념 
+ 특별전 《250년의 뜻\, 80년의 길》
+LOCATION:서울대학교 규장각한국학연구원 전시실(B1)
+DESCRIPTION:서울대학교 규장각한국학연구원은 규장각 창립
+  250주년과 서울대학교 개교 80주년을 맞이하여 특별전 
+ 《250년의 뜻\, 80년의 길》을 개최합니다.\n원문: https://ww
+ w.snu.ac.kr/snunow/events?md=v&bbsidx=180788
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180788
 END:VEVENT
 END:VCALENDAR
