@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:180593@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261217
 SUMMARY:대학생활문화원 이웃사랑 12월 1차 특별단기봉사활
@@ -28,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
 END:VEVENT
 BEGIN:VEVENT
 UID:180224@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261220
 SUMMARY:제31회 중앙도서관 작은 전시회 「ALTER AIM」 개최
@@ -41,7 +41,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180224
 END:VEVENT
 BEGIN:VEVENT
 UID:180269@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;TZID=Asia/Seoul:20261207T103000
 DTEND;TZID=Asia/Seoul:20261207T121000
 SUMMARY:2026학년도 2학기 〈베리타스 실천: 연극적 표현과 
@@ -54,7 +54,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180269
 END:VEVENT
 BEGIN:VEVENT
 UID:180188@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:시대악기로 만나는 고전과 낭만: 제4회 HIP Class Conce
@@ -68,7 +68,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180188
 END:VEVENT
 BEGIN:VEVENT
 UID:180686@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;TZID=Asia/Seoul:20261210T160000
 DTEND;TZID=Asia/Seoul:20261210T170000
 SUMMARY:SNU OGA_HAPPY HOUR (2026-12-10\, Thu\, 16:00~17:00) Invitation (202
@@ -81,8 +81,23 @@ DESCRIPTION:서울대학교 국제처(OGA)는 매주 목요일 오후 4시
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180686
 END:VEVENT
 BEGIN:VEVENT
+UID:180908@snu-events
+DTSTAMP:20261212T084747Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261223
+SUMMARY:대학생활문화원 이웃사랑 12월 2차 특별단기봉사활
+ 동 및 나눔교육 참여자 모집
+LOCATION:우리마포복지관 5층 햇살정원
+DESCRIPTION:안녕하세요\, 서울대학교 대학생활문화원 이웃
+ 사랑 프로그램입니다. 12월 2차 특별단기봉사활동 및 나
+ 눔교육 참여자를 아래와 같이 모집하고 있사오니 많은 
+ 관심과 신청 바랍니다.\n원문: https://www.snu.ac.kr/snunow/event
+ s?md=v&bbsidx=180908
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180908
+END:VEVENT
+BEGIN:VEVENT
 UID:180167@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;TZID=Asia/Seoul:20261213T123000
 DTEND;TZID=Asia/Seoul:20261213T180000
 SUMMARY:[MD Winners]2026 HMS(Healthcare Management Symposium) 개최 🚀
@@ -94,7 +109,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180167
 END:VEVENT
 BEGIN:VEVENT
 UID:180293@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;TZID=Asia/Seoul:20261215T183000
 DTEND;TZID=Asia/Seoul:20261215T193000
 SUMMARY:[서양화과]2026 머터리얼 라이브러리 쇼케이스: Field
@@ -107,7 +122,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180293
 END:VEVENT
 BEGIN:VEVENT
 UID:180761@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[2026년 12월 화요음악회 안내]🎤 소프라노 이혜정 
@@ -120,7 +135,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180761
 END:VEVENT
 BEGIN:VEVENT
 UID:180767@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;TZID=Asia/Seoul:20261222T130000
 DTEND;TZID=Asia/Seoul:20261222T144000
 SUMMARY:씨네큐브와 함께하는 중앙도서관 예술영화 상영회
@@ -133,7 +148,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180767
 END:VEVENT
 BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
@@ -146,7 +161,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
 END:VEVENT
 BEGIN:VEVENT
 UID:180788@snu-events
-DTSTAMP:20261211T045812Z
+DTSTAMP:20261212T084747Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270327
 SUMMARY:규장각 창립 250주년·서울대학교 개교 80주년 기념 
@@ -157,5 +172,18 @@ DESCRIPTION:서울대학교 규장각한국학연구원은 규장각 창립
  《250년의 뜻\, 80년의 길》을 개최합니다.\n원문: https://ww
  w.snu.ac.kr/snunow/events?md=v&bbsidx=180788
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180788
+END:VEVENT
+BEGIN:VEVENT
+UID:180911@snu-events
+DTSTAMP:20261212T084747Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270114
+SUMMARY:[중앙도서관]제32회 중앙도서관 작은 전시회 「바
+ 람」 개최
+LOCATION:중앙도서관 관정관 1층 관정 갤러리
+DESCRIPTION:중앙도서관은 중앙 순수미술 동아리 미동과 함
+ 께 「바람」 전시를 개최합니다.\n원문: https://www.snu.ac.kr
+ /snunow/events?md=v&bbsidx=180911
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180911
 END:VEVENT
 END:VCALENDAR
