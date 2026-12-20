@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:180593@snu-events
-DTSTAMP:20261214T002131Z
+DTSTAMP:20261220T005320Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261217
 SUMMARY:대학생활문화원 이웃사랑 12월 1차 특별단기봉사활
@@ -27,22 +27,8 @@ DESCRIPTION:12월 1차 특별단기봉사활동 및 나눔교육 참여자
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
 END:VEVENT
 BEGIN:VEVENT
-UID:180686@snu-events
-DTSTAMP:20261214T002131Z
-DTSTART;TZID=Asia/Seoul:20261210T160000
-DTEND;TZID=Asia/Seoul:20261210T170000
-SUMMARY:SNU OGA_HAPPY HOUR (2026-12-10\, Thu\, 16:00~17:00) Invitation (202
- 6 Fall)
-LOCATION:국제처 1층 라운지(152동\, CJ International Center)
-DESCRIPTION:서울대학교 국제처(OGA)는 매주 목요일 오후 4시
- 부터 5시까지 학생들이 자유롭게 만나고 교류하며 잠시 
- 쉬어갈 수 있는 HAPPY HOUR를 운영합니다.\n원문: https://www.s
- nu.ac.kr/snunow/events?md=v&bbsidx=180686
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180686
-END:VEVENT
-BEGIN:VEVENT
 UID:180908@snu-events
-DTSTAMP:20261214T002131Z
+DTSTAMP:20261220T005320Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261223
 SUMMARY:대학생활문화원 이웃사랑 12월 2차 특별단기봉사활
@@ -57,7 +43,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180908
 END:VEVENT
 BEGIN:VEVENT
 UID:180167@snu-events
-DTSTAMP:20261214T002131Z
+DTSTAMP:20261220T005320Z
 DTSTART;TZID=Asia/Seoul:20261213T123000
 DTEND;TZID=Asia/Seoul:20261213T180000
 SUMMARY:[MD Winners]2026 HMS(Healthcare Management Symposium) 개최 🚀
@@ -69,7 +55,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180167
 END:VEVENT
 BEGIN:VEVENT
 UID:180767@snu-events
-DTSTAMP:20261214T002131Z
+DTSTAMP:20261220T005320Z
 DTSTART;TZID=Asia/Seoul:20261222T130000
 DTEND;TZID=Asia/Seoul:20261222T144000
 SUMMARY:씨네큐브와 함께하는 중앙도서관 예술영화 상영회
@@ -79,5 +65,30 @@ DESCRIPTION:씨네큐브와 함께하는 중앙도서관 예술영화 상
  영회 신청 안내\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
  idx=180767
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180767
+END:VEVENT
+BEGIN:VEVENT
+UID:181007@snu-events
+DTSTAMP:20261220T005320Z
+DTSTART;TZID=Asia/Seoul:20261223T170000
+DTEND;TZID=Asia/Seoul:20261223T200000
+SUMMARY:Invitation to SHANUM Day
+LOCATION:서울대학교 60동 1층\,『SNU Commons 행정관』
+DESCRIPTION:Invitation to SHANUM Day\n원문: https://www.snu.ac.kr/snunow/
+ events?md=v&bbsidx=181007
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181007
+END:VEVENT
+BEGIN:VEVENT
+UID:181133@snu-events
+DTSTAMP:20261220T005320Z
+DTSTART;TZID=Asia/Seoul:20261229T180000
+DTEND;TZID=Asia/Seoul:20261229T190000
+SUMMARY:[서울대학교 학생사회공헌단]2026학년도 2학기 프로
+ 젝트 성과공유회에 당신을 초대합니다.
+LOCATION:서울대학교 153동 210호
+DESCRIPTION:서울대학교 글로벌사회공헌단 소속 학내 공식 
+ 단체 학생사회공헌단의 2026학년도 2학기 프로젝트 성과
+ 공유회에 당신을 초대합니다.\n원문: https://www.snu.ac.kr/snu
+ now/events?md=v&bbsidx=181133
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181133
 END:VEVENT
 END:VCALENDAR
