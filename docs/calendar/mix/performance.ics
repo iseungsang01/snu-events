@@ -14,34 +14,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:180761@snu-events
-DTSTAMP:20261222T001539Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[2026년 12월 화요음악회 안내]🎤 소프라노 이혜정 
- 🎼 Soprano Hye Jung Lee
-LOCATION:서울대학교 음악대학 49동 예술관 콘서트홀
-DESCRIPTION:[2026년 12월 화요음악회 안내]🎤 소프라노 이혜
- 정 🎼 Soprano Hye Jung Lee\n원문: https://www.snu.ac.kr/snunow/events
- ?md=v&bbsidx=180761
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180761
-END:VEVENT
-BEGIN:VEVENT
-UID:181001@snu-events
-DTSTAMP:20261222T001539Z
-DTSTART;TZID=Asia/Seoul:20261216T160000
-DTEND;TZID=Asia/Seoul:20261216T170000
-SUMMARY:2026학년도 2학기 종강맞이 「제22회 음악이 흐르는 
- 도서관」 개최
-LOCATION:중앙도서관 관정관 1층 관정마루
-DESCRIPTION:2026학년도 2학기 종강맞이 「제22회 음악이 흐르
- 는 도서관」 개최\n원문: https://www.snu.ac.kr/snunow/events?md=v&
- bbsidx=181001
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181001
-END:VEVENT
-BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
@@ -51,5 +25,19 @@ DESCRIPTION:《BBUREKA : NOISE CITY》는 도시의 소음을 음악으로
  재구성하는 실험적 사운드 퍼포먼스입니다.\n원문: https:
  //www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
+END:VEVENT
+BEGIN:VEVENT
+UID:181340@snu-events
+DTSTAMP:20261225T074920Z
+DTSTART;TZID=Asia/Seoul:20261228T130000
+DTEND;TZID=Asia/Seoul:20261228T144000
+SUMMARY:예술의 전당 「크리스토프 에센바흐 & KBS교향악단 
+ 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세
+ 요
+LOCATION:SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스
+DESCRIPTION:예술의 전당 「크리스토프 에센바흐 & KBS교향악
+ 단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보
+ 세요\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181340
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181340
 END:VEVENT
 END:VCALENDAR

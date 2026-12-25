@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:179009@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270201
 SUMMARY:해외 인턴십 및 취업 지원 프로그램 참여자 모집
@@ -28,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=179009
 END:VEVENT
 BEGIN:VEVENT
 UID:180197@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026 동계 아랍어 캠프 참가자 모집
@@ -39,23 +39,8 @@ DESCRIPTION:아랍어캠프는 단기간에 어학연수에 준하는 학
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
 END:VEVENT
 BEGIN:VEVENT
-UID:180902@snu-events
-DTSTAMP:20261222T001539Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261217
-SUMMARY:빅데이터 핀테크 AI 고급 전문가 과정 제15·16기 모
- 집 안내
-LOCATION:
-DESCRIPTION:데이터 분석과 AI\, 핀테크를 서울대학교 교수진
- 에게 배우고\, 실제 기업의 문제를 해결하는 AX 프로젝트
- 까지 경험할 수 있는 고용노동부 K-디지털 트레이닝(KDT) 
- 과정 15·16기 훈련생을 모집합니다.\n원문: https://www.snu.ac
- .kr/snunow/events?md=v&bbsidx=180902
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180902
-END:VEVENT
-BEGIN:VEVENT
 UID:180218@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261221
 SUMMARY:서울대학교 데이터사이언스대학원 2027년도 겨울방
@@ -68,7 +53,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180218
 END:VEVENT
 BEGIN:VEVENT
 UID:180473@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261221
 SUMMARY:[창업지원단]2026 하반기 VC 단기체험 캠프 참가자 
@@ -81,7 +66,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180473
 END:VEVENT
 BEGIN:VEVENT
 UID:180479@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261222
 SUMMARY:2026학년도 학부생 기초과학 첨단실험기자제체험 
@@ -96,21 +81,8 @@ DESCRIPTION:서울대학교 학부대학에서는 학생자율교육프로
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
 END:VEVENT
 BEGIN:VEVENT
-UID:180593@snu-events
-DTSTAMP:20261222T001539Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261217
-SUMMARY:대학생활문화원 이웃사랑 12월 1차 특별단기봉사활
- 동 및 나눔교육 참여자 모집
-LOCATION:서울시청 3층 대회의실
-DESCRIPTION:12월 1차 특별단기봉사활동 및 나눔교육 참여자
- 를 아래와 같이 모집하고 있사오니 많은 관심과 신청 바
- 랍니다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180593
-END:VEVENT
-BEGIN:VEVENT
 UID:180908@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261223
 SUMMARY:대학생활문화원 이웃사랑 12월 2차 특별단기봉사활
@@ -124,34 +96,8 @@ DESCRIPTION:안녕하세요\, 서울대학교 대학생활문화원 이웃
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180908
 END:VEVENT
 BEGIN:VEVENT
-UID:180761@snu-events
-DTSTAMP:20261222T001539Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:[2026년 12월 화요음악회 안내]🎤 소프라노 이혜정 
- 🎼 Soprano Hye Jung Lee
-LOCATION:서울대학교 음악대학 49동 예술관 콘서트홀
-DESCRIPTION:[2026년 12월 화요음악회 안내]🎤 소프라노 이혜
- 정 🎼 Soprano Hye Jung Lee\n원문: https://www.snu.ac.kr/snunow/events
- ?md=v&bbsidx=180761
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180761
-END:VEVENT
-BEGIN:VEVENT
-UID:181001@snu-events
-DTSTAMP:20261222T001539Z
-DTSTART;TZID=Asia/Seoul:20261216T160000
-DTEND;TZID=Asia/Seoul:20261216T170000
-SUMMARY:2026학년도 2학기 종강맞이 「제22회 음악이 흐르는 
- 도서관」 개최
-LOCATION:중앙도서관 관정관 1층 관정마루
-DESCRIPTION:2026학년도 2학기 종강맞이 「제22회 음악이 흐르
- 는 도서관」 개최\n원문: https://www.snu.ac.kr/snunow/events?md=v&
- bbsidx=181001
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181001
-END:VEVENT
-BEGIN:VEVENT
 UID:181145@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:2026-겨울방학 글쓰기능력향상 프로그램 모집 안내
@@ -164,7 +110,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181145
 END:VEVENT
 BEGIN:VEVENT
 UID:180650@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270111
 SUMMARY:서울대학교 교직이수자들을 위한 행복 증진 프로
@@ -177,7 +123,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180650
 END:VEVENT
 BEGIN:VEVENT
 UID:181214@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270104
 SUMMARY:[경력개발센터]기업탐방 국가정보원 참여자 모집(~
@@ -191,7 +137,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181214
 END:VEVENT
 BEGIN:VEVENT
 UID:180767@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;TZID=Asia/Seoul:20261222T130000
 DTEND;TZID=Asia/Seoul:20261222T144000
 SUMMARY:씨네큐브와 함께하는 중앙도서관 예술영화 상영회
@@ -204,7 +150,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180767
 END:VEVENT
 BEGIN:VEVENT
 UID:180272@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
@@ -216,8 +162,22 @@ DESCRIPTION:《BBUREKA : NOISE CITY》는 도시의 소음을 음악으로
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
 END:VEVENT
 BEGIN:VEVENT
+UID:181295@snu-events
+DTSTAMP:20261225T074920Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270104
+SUMMARY:[경력개발센터]2026학년도 동계 SNU人 취업캠프 참여
+ 자 모집(~1/3)
+LOCATION:롯데국제교육관 208호\, 603~605호
+DESCRIPTION:경력개발센터에서는 2027년 상반기 취업을 준비
+ 하는 본교 대학(원)생의 취업 준비 역량 강화를 위해 「2
+ 026학년도 동계 SNU人 취업캠프」를 운영합니다.\n원문: ht
+ tps://www.snu.ac.kr/snunow/events?md=v&bbsidx=181295
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181295
+END:VEVENT
+BEGIN:VEVENT
 UID:181007@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;TZID=Asia/Seoul:20261223T170000
 DTEND;TZID=Asia/Seoul:20261223T200000
 SUMMARY:Invitation to SHANUM Day
@@ -227,8 +187,22 @@ DESCRIPTION:Invitation to SHANUM Day\n원문: https://www.snu.ac.kr/snunow/
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181007
 END:VEVENT
 BEGIN:VEVENT
+UID:181340@snu-events
+DTSTAMP:20261225T074920Z
+DTSTART;TZID=Asia/Seoul:20261228T130000
+DTEND;TZID=Asia/Seoul:20261228T144000
+SUMMARY:예술의 전당 「크리스토프 에센바흐 & KBS교향악단 
+ 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보세
+ 요
+LOCATION:SNU Commons 중앙도서관(중앙도서관 본관 1층) 뉴박스
+DESCRIPTION:예술의 전당 「크리스토프 에센바흐 & KBS교향악
+ 단 말러 교향곡 제2번 부활」 을 중앙도서관에서 만나보
+ 세요\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181340
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181340
+END:VEVENT
+BEGIN:VEVENT
 UID:181133@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;TZID=Asia/Seoul:20261229T180000
 DTEND;TZID=Asia/Seoul:20261229T190000
 SUMMARY:[서울대학교 학생사회공헌단]2026학년도 2학기 프로
@@ -242,7 +216,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181133
 END:VEVENT
 BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261222T001539Z
+DTSTAMP:20261225T074920Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집
