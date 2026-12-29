@@ -14,36 +14,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:180197@snu-events
-DTSTAMP:20261228T023524Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261222
-SUMMARY:2026 동계 아랍어 캠프 참가자 모집
-LOCATION:
-DESCRIPTION:아랍어캠프는 단기간에 어학연수에 준하는 학
- 습 효과를 누릴 수 있는 집중 아랍어 학습 프로그램입니
- 다.\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180197
-END:VEVENT
-BEGIN:VEVENT
-UID:180479@snu-events
-DTSTAMP:20261228T023524Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261222
-SUMMARY:2026학년도 학부생 기초과학 첨단실험기자제체험 
- 학생연구프로그램 모집 안내
-LOCATION:기초과학공동기기원(139동) 교육세미나실(2F 205호
- 실) 및 해당 장비실
-DESCRIPTION:서울대학교 학부대학에서는 학생자율교육프로
- 그램의 일환으로 기초과학공동기기원과 협력하여 학부
- 생들에게 다양한 첨단실험장비를 직접 체험하고 이를 
- 활용한 연구를 수행하는 기회를 제공하고자 합니다.\n원
- 문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180479
-END:VEVENT
-BEGIN:VEVENT
 UID:181145@snu-events
-DTSTAMP:20261228T023524Z
+DTSTAMP:20261229T001036Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:2026-겨울방학 글쓰기능력향상 프로그램 모집 안내
@@ -56,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181145
 END:VEVENT
 BEGIN:VEVENT
 UID:180650@snu-events
-DTSTAMP:20261228T023524Z
+DTSTAMP:20261229T001036Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270111
 SUMMARY:서울대학교 교직이수자들을 위한 행복 증진 프로
@@ -69,7 +41,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180650
 END:VEVENT
 BEGIN:VEVENT
 UID:181214@snu-events
-DTSTAMP:20261228T023524Z
+DTSTAMP:20261229T001036Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270104
 SUMMARY:[경력개발센터]기업탐방 국가정보원 참여자 모집(~
@@ -83,7 +55,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181214
 END:VEVENT
 BEGIN:VEVENT
 UID:181295@snu-events
-DTSTAMP:20261228T023524Z
+DTSTAMP:20261229T001036Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270104
 SUMMARY:[경력개발센터]2026학년도 동계 SNU人 취업캠프 참여
@@ -97,7 +69,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181295
 END:VEVENT
 BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261228T023524Z
+DTSTAMP:20261229T001036Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집
