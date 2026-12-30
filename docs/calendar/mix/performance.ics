@@ -14,21 +14,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:180272@snu-events
-DTSTAMP:20261229T001036Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261224
-SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
- 《BBUREKA : NOISE CITY》
-LOCATION:서울대학교 68동 제1파워플랜트
-DESCRIPTION:《BBUREKA : NOISE CITY》는 도시의 소음을 음악으로 
- 재구성하는 실험적 사운드 퍼포먼스입니다.\n원문: https:
- //www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
-END:VEVENT
-BEGIN:VEVENT
 UID:181340@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;TZID=Asia/Seoul:20261228T130000
 DTEND;TZID=Asia/Seoul:20261228T144000
 SUMMARY:예술의 전당 「크리스토프 에센바흐 & KBS교향악단 

@@ -14,60 +14,23 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:180908@snu-events
-DTSTAMP:20261229T001036Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261223
-SUMMARY:대학생활문화원 이웃사랑 12월 2차 특별단기봉사활
- 동 및 나눔교육 참여자 모집
-LOCATION:우리마포복지관 5층 햇살정원
-DESCRIPTION:안녕하세요\, 서울대학교 대학생활문화원 이웃
- 사랑 프로그램입니다. 12월 2차 특별단기봉사활동 및 나
- 눔교육 참여자를 아래와 같이 모집하고 있사오니 많은 
- 관심과 신청 바랍니다.\n원문: https://www.snu.ac.kr/snunow/event
- s?md=v&bbsidx=180908
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180908
-END:VEVENT
-BEGIN:VEVENT
-UID:180767@snu-events
-DTSTAMP:20261229T001036Z
-DTSTART;TZID=Asia/Seoul:20261222T130000
-DTEND;TZID=Asia/Seoul:20261222T144000
-SUMMARY:씨네큐브와 함께하는 중앙도서관 예술영화 상영회
-  신청 안내
-LOCATION:SNU Commons 중앙도서관 뉴박스
-DESCRIPTION:씨네큐브와 함께하는 중앙도서관 예술영화 상
- 영회 신청 안내\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbs
- idx=180767
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180767
-END:VEVENT
-BEGIN:VEVENT
-UID:180272@snu-events
-DTSTAMP:20261229T001036Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261224
-SUMMARY:🏙️ 도시의 소음을 음악으로\, 사운드 퍼포먼스 
- 《BBUREKA : NOISE CITY》
-LOCATION:서울대학교 68동 제1파워플랜트
-DESCRIPTION:《BBUREKA : NOISE CITY》는 도시의 소음을 음악으로 
- 재구성하는 실험적 사운드 퍼포먼스입니다.\n원문: https:
- //www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180272
-END:VEVENT
-BEGIN:VEVENT
-UID:181007@snu-events
-DTSTAMP:20261229T001036Z
-DTSTART;TZID=Asia/Seoul:20261223T170000
-DTEND;TZID=Asia/Seoul:20261223T200000
-SUMMARY:Invitation to SHANUM Day
-LOCATION:서울대학교 60동 1층\,『SNU Commons 행정관』
-DESCRIPTION:Invitation to SHANUM Day\n원문: https://www.snu.ac.kr/snunow/
- events?md=v&bbsidx=181007
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181007
+UID:181421@snu-events
+DTSTAMP:20261230T171955Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270109
+SUMMARY:[서울대학교 경력개발센터]2026학년도 동계 진로혼
+ 란 집단상담 참여자 모집(~1/8)
+LOCATION:서울대학교 롯데국제교육관 207호
+DESCRIPTION:경력개발센터에서는 지난 2026년을 돌아보고\, 
+ 비슷한 고민을 가진 학우들과 이야기를 나누며 앞으로
+ 의 삶과 진로 방향을 탐색하는 [동계 진로혼란 집단상담
+ ]을 진행합니다. 🌱\n원문: https://www.snu.ac.kr/snunow/events?md
+ =v&bbsidx=181421
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181421
 END:VEVENT
 BEGIN:VEVENT
 UID:181340@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;TZID=Asia/Seoul:20261228T130000
 DTEND;TZID=Asia/Seoul:20261228T144000
 SUMMARY:예술의 전당 「크리스토프 에센바흐 & KBS교향악단 
@@ -80,8 +43,23 @@ DESCRIPTION:예술의 전당 「크리스토프 에센바흐 & KBS교향악
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181340
 END:VEVENT
 BEGIN:VEVENT
+UID:181418@snu-events
+DTSTAMP:20261230T171955Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270107
+SUMMARY:[경력개발센터]기업탐방 삼성바이오로직스 참여자
+  모집(~1/6)
+LOCATION:삼성바이오로직스 송도캠퍼스(인천광역시 연수구
+  송도바이오대로 300)
+DESCRIPTION:서울대학교 경력개발센터에서는 본교 재학생의
+  진로 탐색과 취업 준비를 지원하기 위해 「기업탐방(삼
+ 성바이오로직스)」 프로그램을 운영합니다.\n원문: https:
+ //www.snu.ac.kr/snunow/events?md=v&bbsidx=181418
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181418
+END:VEVENT
+BEGIN:VEVENT
 UID:181133@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;TZID=Asia/Seoul:20261229T180000
 DTEND;TZID=Asia/Seoul:20261229T190000
 SUMMARY:[서울대학교 학생사회공헌단]2026학년도 2학기 프로
@@ -92,5 +70,19 @@ DESCRIPTION:서울대학교 글로벌사회공헌단 소속 학내 공식
  공유회에 당신을 초대합니다.\n원문: https://www.snu.ac.kr/snu
  now/events?md=v&bbsidx=181133
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181133
+END:VEVENT
+BEGIN:VEVENT
+UID:181466@snu-events
+DTSTAMP:20261230T171955Z
+DTSTART;TZID=Asia/Seoul:20270108T153000
+DTEND;TZID=Asia/Seoul:20270108T163000
+SUMMARY:[영화영상학 연계전공]제2회 단편영화 시사회 안내
+  (1/8\, 15:30)
+LOCATION:서울대학교 8동 101호
+DESCRIPTION:영화영상학 연계전공 제2회 단편영화 시사회를 
+ 아래와 같이 개최합니다. 영화에 관심 있는 여러분의 많
+ 은 관심과 참석을 부탁드립니다.\n원문: https://www.snu.ac.kr
+ /snunow/events?md=v&bbsidx=181466
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181466
 END:VEVENT
 END:VCALENDAR

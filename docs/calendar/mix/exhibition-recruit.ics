@@ -15,7 +15,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:181145@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:2026-겨울방학 글쓰기능력향상 프로그램 모집 안내
@@ -28,7 +28,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181145
 END:VEVENT
 BEGIN:VEVENT
 UID:180650@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270111
 SUMMARY:서울대학교 교직이수자들을 위한 행복 증진 프로
@@ -40,22 +40,8 @@ DESCRIPTION:서울대학교 교직이수자들을 위한 행복 증진 프
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180650
 END:VEVENT
 BEGIN:VEVENT
-UID:181013@snu-events
-DTSTAMP:20261229T001036Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261224
-SUMMARY:학생사회공헌단 마주팀 시니어 예술인 단체전 〈
- 나를 웃게 만드는 것〉
-LOCATION:서울대학교 미술관 렉처홀(서울 관악구 신림동 산
- 56-1\, 151동)
-DESCRIPTION:학생사회공헌단 마주팀 시니어 예술인 단체전 
- 〈나를 웃게 만드는 것〉\n원문: https://www.snu.ac.kr/snunow/ev
- ents?md=v&bbsidx=181013
-URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181013
-END:VEVENT
-BEGIN:VEVENT
 UID:181214@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270104
 SUMMARY:[경력개발센터]기업탐방 국가정보원 참여자 모집(~
@@ -69,7 +55,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181214
 END:VEVENT
 BEGIN:VEVENT
 UID:181295@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270104
 SUMMARY:[경력개발센터]2026학년도 동계 SNU人 취업캠프 참여
@@ -83,7 +69,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181295
 END:VEVENT
 BEGIN:VEVENT
 UID:180788@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270327
 SUMMARY:규장각 창립 250주년·서울대학교 개교 80주년 기념 
@@ -97,7 +83,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180788
 END:VEVENT
 BEGIN:VEVENT
 UID:180911@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270114
 SUMMARY:[중앙도서관]제32회 중앙도서관 작은 전시회 「바
@@ -109,8 +95,30 @@ DESCRIPTION:중앙도서관은 중앙 순수미술 동아리 미동과 함
 URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=180911
 END:VEVENT
 BEGIN:VEVENT
+UID:181427@snu-events
+DTSTAMP:20261230T171955Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270120
+SUMMARY:(1/19마감) 주니어 펠로우 제15기생 모집
+LOCATION:
+DESCRIPTION:서울대학교 일본연구소 주니어 펠로우 제 15기
+ 생 모집\n원문: https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181427
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181427
+END:VEVENT
+BEGIN:VEVENT
+UID:181520@snu-events
+DTSTAMP:20261230T171955Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270112
+SUMMARY:공간에 펼쳐진 문학\, 〈언어의 심장〉
+LOCATION:서울대학교 문화예술원 파워플랜트 (68동)
+DESCRIPTION:공간에 펼쳐진 문학\, 〈언어의 심장〉\n원문: ht
+ tps://www.snu.ac.kr/snunow/events?md=v&bbsidx=181520
+URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181520
+END:VEVENT
+BEGIN:VEVENT
 UID:181304@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;TZID=Asia/Seoul:20270108T160000
 DTEND;TZID=Asia/Seoul:20270108T170000
 SUMMARY:[서울대미술관]《식물이라는 질문: Why Plants?》 전
@@ -123,7 +131,7 @@ URL:https://www.snu.ac.kr/snunow/events?md=v&bbsidx=181304
 END:VEVENT
 BEGIN:VEVENT
 UID:179894@snu-events
-DTSTAMP:20261229T001036Z
+DTSTAMP:20261230T171955Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270204
 SUMMARY:2026 동계 일본어캠프 참가자 모집
